@@ -1,0 +1,412 @@
+{
+ "lift_kinds": {
+  "lift_ok": 1177,
+  "sem_None": 1745
+ },
+ "lift_kinds_by_register": {
+  "R1": {
+   "lift_ok": 303,
+   "sem_None": 319
+  },
+  "R2": {
+   "sem_None": 379,
+   "lift_ok": 283
+  },
+  "R3": {
+   "lift_ok": 218,
+   "sem_None": 402
+  },
+  "R4": {
+   "sem_None": 315,
+   "lift_ok": 112
+  },
+  "R5": {
+   "sem_None": 330,
+   "lift_ok": 261
+  }
+ },
+ "nltk_error_types": {},
+ "top_fails": 1745,
+ "of_which_another_nbest_candidate_lifts": 297,
+ "samples": {
+  "sem_None": [
+   {
+    "sent": "Long dismissed as evidence of poor mixing , these lime - rich inclusions may have helped the material repair itself .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "But understanding ancient mixtures could help engineers design more durable materials , reducing repairs , replacement and the emissions associated with produci",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Sleep does more than restore energy : it helps the brain stabilize and reorganize memories , a process known as memory consolidation .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Research suggests that getting enough sleep after learning can improve recall , while disrupted or insufficient sleep can make it harder to retain new informati",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "During deep non - rapid eye movement , or non - REM , sleep , the brain produces coordinated bursts of activity .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 24,
+     "success": 1
+    }
+   },
+   {
+    "sent": "Slow waves , brief electrical bursts called sleep spindles , and rapid events in the hippocampus known as sharp - wave ripples appear to help reactivate recentl",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Scientists think this coordination supports communication between the hippocampus , which is important for forming new memories , and networks across the cerebr",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Consolidation likely depends on several stages working together , and findings vary across tasks and studies .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 21,
+     "success": 4
+    }
+   },
+   {
+    "sent": "The practical message is straightforward : an all - night study session may sacrifice both learning capacity and the overnight processing that helps information",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Most adults are advised to get seven to nine hours of sleep regularly .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Still , sleep does not preserve every experience equally , and it is not a substitute for effective study .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 23,
+     "success": 2
+    }
+   },
+   {
+    "sent": "Fermentation remains an important tool in food preservation , using microorganisms to turn perishable ingredients into products that can last longer while devel",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "The process underpins foods ranging from yogurt and cheese to sauerkraut , kimchi and fermented sausages .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Bacteria , yeasts or molds transform sugars and other nutrients , producing acids , alcohol or other compounds that can slow spoilage and inhibit some harmful m",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 24,
+     "success": 1
+    }
+   },
+   {
+    "sent": "Cabbage , cucumbers and other vegetables can be fermented when plentiful , extending their usefulness beyond the period when they would normally remain fresh .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 19,
+     "success": 6
+    }
+   },
+   {
+    "sent": "Successful preservation depends on the food , the microorganisms involved and controls such as salt concentration , temperature , acidity and time .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 19,
+     "success": 6
+    }
+   },
+   {
+    "sent": "Some fermented products still require refrigeration , and fermentation should not be confused with canning , which uses heat processing to achieve shelf stabili",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Some fermented foods contain live microorganisms , but others are heated or processed in ways that kill them .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "But behind the rustic loaves is a demanding balance of fermentation , temperature and timing .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 9,
+     "success": 16
+    }
+   },
+   {
+    "sent": "Regular feedings keep that culture active , allowing it to raise dough and develop the bread \u2019s characteristic flavor .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Fermentation speeds up in warm kitchens and slows in cool ones , making rigid schedules unreliable .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Equipment can help , but elaborate setups are not essential .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "A kitchen scale improves consistency , while a covered , oven - safe pot traps steam during baking , helping the loaf expand before its crust hardens .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Fermentation can reduce some compounds that affect mineral absorption , but sourdough \u2019s nutritional value still depends heavily on its ingredients .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 25
+    }
+   },
+   {
+    "sent": "Whole - grain loaves generally provide more fiber than those made with refined flour .",
+    "n_candidates": 25,
+    "statuses": {
+     "null": 22,
+     "success": 3
+    }
+   }
+  ]
+ },
+ "h1_distinct_spurious_samples": [
+  {
+   "sent": "For governments and utilities , the central question is increasingly where desalination fits within a wider water strategy .",
+   "A": "(_for(exists v1.(_utility(v1) & _government(v1) & TrueP & TrueP),e",
+   "B": "(_for((exists v1.(_government(v1) & TrueP & TrueP) & exists v2.(_ut"
+  },
+  {
+   "sent": "Retreat does not mean the ice has started moving backward .",
+   "A": "exists v1.(_retreat(v1) & TrueP & -_mean(v1,exists v2.(_ice(v2) & TrueP & _have(v2) & _start(v2",
+   "B": "exists v1.(_retreat(v1) & TrueP & -(_backward(v1) & _mean(v1,exists v2.(_ice(v2) & TrueP & _have(v2) & _start(v2"
+  },
+  {
+   "sent": "These challenges motivate the development and evaluation of navigation architectures that exploit diverse measurements while providing dependable performance an",
+   "A": "& _measurement(v4) & TrueP & _exploit(v3,v4)) & exists v5.(_transparent(v5) & _assessment(v5) & _dependable(v5) & _performance(v5) ",
+   "B": "& _measurement(v4) & TrueP & _exploit(v3,v4)) & exists v5.(_dependable(v5) & _performance(v5) & exists v6.(_solution(v6) & _confid"
+  },
+  {
+   "sent": "Woodblock printing developed in East Asia centuries before mechanized printing appeared in Europe , while movable type was introduced in China during the eleven",
+   "A": ") & _type(v6) & TrueP & _of(v5,v6)) & TrueP & _include(v4,v5) & _COMMA(\\v7.v7(\\v8.TrueP,\\v9.(_subsequently(v9) & exists ",
+   "B": ") & _type(v6) & TrueP & _of(v5,v6)) & TrueP & _include(v4,v5) & _subsequently(v4) & _COMMA(\\v7 v8.exists v9.((v9 = _korea) & v7(_korea) & v8"
+  },
+  {
+   "sent": "Woodblock printing developed in East Asia centuries before mechanized printing appeared in Europe , while movable type was introduced in China during the eleven",
+   "A": "\\v1 v2.exists v3.(_woodblock(v3) & _printing(v3) & _while(exists v4.(_movable(v4) & _type(v4) & TrueP & exists v",
+   "B": "\\v1 v2.exists v3.(_woodblock(v3) & _printing(v3) & _before(_while(exists v4.(_movable(v4) & _type(v4) & TrueP & _subsequ"
+  },
+  {
+   "sent": "Woodblock printing developed in East Asia centuries before mechanized printing appeared in Europe , while movable type was introduced in China during the eleven",
+   "A": "_of(v2,v3)) & TrueP & _include(v1,v2) & _subsequently(v1) & _COMMA(\\v4.v4(\\v5.TrueP,\\v6.exists v7.((v7 = _korea) & TrueP",
+   "B": "_of(v2,v3)) & TrueP & _include(v1,v2) & _subsequently(v1) & exists v4.(_COMMA(_korea,v4) & TrueP & _in(v1,v4) & _develop(v1)) & exi"
+  },
+  {
+   "sent": "Woodblock printing developed in East Asia centuries before mechanized printing appeared in Europe , while movable type was introduced in China during the eleven",
+   "A": "ing(v3) & _while(exists v4.(_movable(v4) & _type(v4) & TrueP & _subsequently(v4) & exists v5.(_use(v5) & exists v6.(_metal(v6) & _type(v6) &",
+   "B": "ing(v3) & _while(exists v4.(_movable(v4) & _type(v4) & TrueP & exists v5.(_use(v5) & exists v6.(_metal(v6) & _type(v6) &"
+  },
+  {
+   "sent": "Woodblock printing developed in East Asia centuries before mechanized printing appeared in Europe , while movable type was introduced in China during the eleven",
+   "A": "\\v1 v2.exists v3.(_woodblock(v3) & _printing(v3) & exists v4.(_use(v4) & exists v5.(_metal(v5) & _type(v5) & TrueP & _of(v4,v5)) & TrueP & _include(v3,v4) & _while(exists v6.(_movable(v6) & _type(v6) & TrueP & _COMMA(",
+   "B": "\\v1 v2.exists v3.(_woodblock(v3) & _printing(v3) & _while(exists v4.(_movable(v4) & _type(v4) & TrueP & _subseq"
+  },
+  {
+   "sent": "Woodblock printing developed in East Asia centuries before mechanized printing appeared in Europe , while movable type was introduced in China during the eleven",
+   "A": "\\v1 v2.exists v3.(_woodblock(v3) & _printing(v3) & exists v4.(_use(v4) & exists v5.(_metal(v5) & _type(v5) & TrueP & _of(v4,v5)) & TrueP & _include(v3,v4) & _while(exists v6.(_mov",
+   "B": "\\v1 v2.exists v3.(_woodblock(v3) & _printing(v3) & _before(_while(exists v4.(_movable(v4) & _type(v4) & TrueP & ex"
+  },
+  {
+   "sent": "Meanwhile , concentrated investment in selected corridors may reinforce disparities between connected metropolitan areas and peripheral regions , raising questi",
+   "A": "_select(v2) & _corridor(v2) & TrueP & _in(v1,v2)) & TrueP & _COMMA(\\v3.TrueP,\\v4.exists v5.(_question(v5) & exists v6.(_",
+   "B": "_select(v2) & _corridor(v2) & TrueP & _in(v1,v2)) & TrueP & _may(exists v3.(_disparity(v3) & exists v4.(_COMMA(\\v5.(_peripheral(v5) & _region(v5) & _connected(v5) &"
+  },
+  {
+   "sent": "Meanwhile , concentrated investment in selected corridors may reinforce disparities between connected metropolitan areas and peripheral regions , raising questi",
+   "A": "eP & _in(v1,v2)) & TrueP & _may(exists v3.(_disparity(v3) & exists v4.(_COMMA(\\v5.(_peripheral(v5) & _region(v5) & _connected(v5) &",
+   "B": "eP & _in(v1,v2)) & TrueP & _may(exists v3.(_disparity(v3) & _COMMA(\\v4 v5.(exists v6.(_connected(v6) & _metropolitan(v6)"
+  },
+  {
+   "sent": "In particular , women \u2019s cycling became associated with expanded physical autonomy and challenges to restrictive clothing and social conventions , although part",
+   "A": "(_in(exists v1.(_particular(v1) & TrueP & TrueP),exists v2.(_woman(v2) & exists v3.(_cycling(v3) & TrueP & _\u2019s(v2,v3))",
+   "B": "(_in(exists v1.(_particular(v1) & TrueP & TrueP),_although(exists v2.(_participation(v2) & TrueP & _remain(v2) & _uneven(v2)),exists v3.(_woman(v3) & exists v4.(_cycling(v4) & TrueP & _\u2019s(v3,v4))"
+  },
+  {
+   "sent": "In particular , women \u2019s cycling became associated with expanded physical autonomy and challenges to restrictive clothing and social conventions , although part",
+   "A": "(v3) & exists v4.(_cycling(v4) & TrueP & _\u2019s(v3,v4)) & TrueP & _COMMA(\\v5.v5(\\v6.TrueP,\\v7.(_associate(v7) & exists v8.(",
+   "B": "(v3) & exists v4.(_cycling(v4) & TrueP & _\u2019s(v3,v4)) & TrueP & _associate(v3) & _COMMA(\\v5 v6.(exists v7.(_expand(v7) & _physical(v7) & _"
+  },
+  {
+   "sent": "In particular , women \u2019s cycling became associated with expanded physical autonomy and challenges to restrictive clothing and social conventions , although part",
+   "A": "(v3) & exists v4.(_cycling(v4) & TrueP & _\u2019s(v3,v4)) & TrueP & _COMMA((exists v5.(_expand(v5) & _physical(v5) & _autonom",
+   "B": "(v3) & exists v4.(_cycling(v4) & TrueP & _\u2019s(v3,v4)) & TrueP & _associate(v3) & _COMMA(\\v5 v6.(exists v7.(_expand(v7) & _physical(v7) & _"
+  },
+  {
+   "sent": "In particular , women \u2019s cycling became associated with expanded physical autonomy and challenges to restrictive clothing and social conventions , although part",
+   "A": "(_in(exists v1.(_particular(v1) & TrueP & TrueP),_although(exists v2.(_participation(v2) & TrueP & _remain(v2) & _un",
+   "B": "(_in(exists v1.(_particular(v1) & TrueP & TrueP),exists v2.(_woman(v2) & exists v3.(_cycling(v3) & TrueP & _\u2019s(v2,v3)) & TrueP & _although(exists v4.(_"
+  },
+  {
+   "sent": "In particular , women \u2019s cycling became associated with expanded physical autonomy and challenges to restrictive clothing and social conventions , although part",
+   "A": "v4.(_participation(v4) & TrueP & _remain(v4) & _uneven(v4)),(_associate(v2) & _COMMA(\\v5 v6.(exists v7.(_expand(v7) & _physical(v7) & _aut",
+   "B": "v4.(_participation(v4) & TrueP & _remain(v4) & _uneven(v4)),_COMMA(exists v5.(_challenge(v5) & _expand(v5) & _physical(v"
+  },
+  {
+   "sent": "In return , they get shelter and nutrients .",
+   "A": "(_return(v1) & TrueP & TrueP),exists v2.(TrueP & exists v3.(_shelter(v3) & TrueP & _get(v2,v3)) & exists v4.(_nutrient(v",
+   "B": "(_return(v1) & TrueP & TrueP),exists v2.(TrueP & exists v3.(_nutrient(v3) & _shelter(v3) & TrueP & _get(v2,v3)))) & exists v4.(TrueP & e"
+  },
+  {
+   "sent": "Also , that peppery catch you sometimes get at the back of your throat is not necessarily a bad thing .",
+   "A": "exists v1.(_peppery(v1) & _catch(v1) & exists v2.(TrueP & exists v3.(_back(v3) & exists v4.(_throat(v4) & TrueP & _of(",
+   "B": "exists v1.(_peppery(v1) & _catch(v1) & exists v2.(TrueP & _sometimes(v2) & exists v3.(_back(v3) & exists v4.(_throat(v4) & TrueP & _of("
+  },
+  {
+   "sent": "Some are fixed to the seabed , while others actually float , held in place by huge mooring lines .",
+   "A": "exists v1.(TrueP & _COMMA(\\v2.TrueP,\\v3.exists v4.(_huge(v4) & _mooring(v4) & _",
+   "B": "_COMMA(\\v1.TrueP,\\v2.exists v3.(_huge(v3) & _mooring(v3) & _"
+  },
+  {
+   "sent": "Some are fixed to the seabed , while others actually float , held in place by huge mooring lines .",
+   "A": "9 v10.exists v11.(_other(v11) & v9(v11) & v10(v11))),_COMMA(\\v12.v12(\\v13.TrueP,\\v14.(_fix(v14) & exists v15.(_seabed(v15",
+   "B": "9 v10.exists v11.(_other(v11) & v9(v11) & v10(v11))),_COMMA(exists v12.(_seabed(v12) & TrueP & _to(\\v13 v14.v14(\\v15.TrueP,\\v16"
+  },
+  {
+   "sent": "Scotland 's MeyGen project in the Pentland Firth has become a closely watched example of the turbine approach , having delivered tens of gigawatt - hours to the",
+   "A": "h(v3) & TrueP & _in(v1,v3)) & TrueP & _have(v1) & _COMMA(\\v4.TrueP,\\v5.(_have(v5) & exists v6.(_ten(v6) & exists v7.(_gigawatt",
+   "B": "h(v3) & TrueP & _in(v1,v3)) & TrueP & _have(v1) & _COMMA(\\v4 v5.exists v6.(_closely(v6) & _watch(v6) & _example(v6) & exists v7.(_turbine(v7) & _approach(v7) & TrueP & _of(v6,v7)) & v4(v6) & v5(v6)),\\v8.(_have(v8) & exists v9.(_ten(v9) & exists v10.(_gigawat"
+  },
+  {
+   "sent": "At its core , the process is simple .",
+   "A": "(_at(exists v1.(_core(v1) & TrueP & TrueP),exists v2.(_proce",
+   "B": "_COMMA(\\v1.(_at(exists v2.(_core(v2) & TrueP & TrueP),v1) & v1),exists "
+  },
+  {
+   "sent": "Dough typically rises over many hours , sometimes overnight in a refrigerator , which develops the tangy flavor and chewy crumb that define the loaf .",
+   "A": "s v4.(_refrigerator(v4) & v2(v4) & v3(v4)),\\v5.(exists v6.(_chewy(v6) & _crumb(v6) & _tangy(v6) & _flavor(v6) & exists v",
+   "B": "s v4.(_refrigerator(v4) & v2(v4) & v3(v4)),\\v5.(exists v6.(_tangy(v6) & _flavor(v6) & exists v7.(_loaf(v7) & TrueP & _define(v6,v7)) & TrueP & _develop(v5,v6)) & exists v8.(_chewy(v8) & _crumb(v8) & exists v9.(_loaf(v9) & TrueP & _def"
+  },
+  {
+   "sent": "Over many nights , memories become less dependent on the hippocampus and more woven into the broader web of what you already know .",
+   "A": "exists v2.(_memory(v2) & TrueP & _become(v2) & _less(v2) & _more(v2) & _weave(v2) & exists v3.(_broad(v3) & _web(v3) & exists v4.(exists ",
+   "B": "exists v2.(_memory(v2) & TrueP & _become(v2) & _less(v2) & _dependent(v2) & exists v3.(_hippocampus(v3) & TrueP & _on(v2,v3)) & T"
+  },
+  {
+   "sent": "Over many nights , memories become less dependent on the hippocampus and more woven into the broader web of what you already know .",
+   "A": "ueP & TrueP),exists v2.(_memory(v2) & TrueP & _become(v2) & _more(v2) & exists v3.(_broad(v3) & _web(v3) & exists v4.(exists v5.(Tru",
+   "B": "ueP & TrueP),exists v2.(_memory(v2) & TrueP & _become(v2) & exists v3.(_broad(v3) & _web(v3) & exists v4.(exists v5.(Tru"
+  },
+  {
+   "sent": "Recent research has begun to explain why .",
+   "A": "ent(v1) & _research(v1) & TrueP & _have(v1) & _begin(v1) & _why(\\v2.v2(\\v3.TrueP,_explain),\\v4 v5.v5(v1)))",
+   "B": "ent(v1) & _research(v1) & TrueP & _have(v1) & _begin(v1) & _explain(v1))"
+  },
+  {
+   "sent": "Recent research has begun to explain why .",
+   "A": "exists v1.(_recent(v1) & _research(v1) & TrueP & _have(v1) &",
+   "B": "_why(\\v1.v1(\\v2.TrueP,\\v3.(_have(v3) & _begin(v3) & _explain(v3))),\\v4 v5.exists v6.(_recent(v6) & _research(v6) & v4(v6) & v5(v6)))"
+  },
+  {
+   "sent": "Before movable type , a book was a luxury object copied laboriously by hand .",
+   "A": "1) & TrueP & TrueP),exists v2.(_book(v2) & TrueP & exists v3.(_hand(v3) & TrueP & _by(v2,v3) & exists v4.(_luxury(v4) & ",
+   "B": "1) & TrueP & TrueP),exists v2.(_book(v2) & TrueP & exists v3.(_luxury(v3) & _object(v3) & exists v4.(_hand(v4) & TrueP & _by(v3,v4) & _laboriously(v3) & _copy("
+  },
+  {
+   "sent": "It is also kinder to the environment than diets heavy in red and processed meat .",
+   "A": "exists v1.(TrueP & _also(v1) & exists v2.(_process(v2) & _red(v2) & _meat(v2) & TrueP & _in(v1,v2) & ex",
+   "B": "exists v1.(TrueP & _also(v1) & exists v2.(_diet(v2) & exists v3.(_process(v3) & _red(v3) & _meat(v3) & TrueP & _in(v2,v3) & _h"
+  },
+  {
+   "sent": "Current global capacity is dominated by two approaches : thermal processes , such as multi - stage flash and multi - effect distillation , and membrane - based ",
+   "A": "rueP & _HYPHEN(\\v2 v3.exists v4.(_two(v4) & _approach(v4) & _COMMA(\\v5 v6.exists v7.(_thermal(v7) & _process(v7) & v5(v7",
+   "B": "rueP & _HYPHEN(\\v2 v3.exists v4.(_two(v4) & _approach(v4) & exists v5.(_COMMA(\\v6.(_thermal(v6) & _process(v6)),v5) & exists v7.(_m"
+  }
+ ],
+ "h1_unparseable_samples": [
+  {
+   "sent": "I went down a rabbit hole about how olive oil is made , and it is surprisingly interesting .",
+   "A": "(exists x.(TrueP & _surprisingly(x) & _interesting(x)) & _COMMA)(exists x.(TrueP & exists z1656.(_rabbit(z1656) & _hole(z1656) & TrueP & _down(x,z1656) & _go(x)) & exists z1657.(_olive(z1657) & _oil(z1657) & TrueP & _make(z1657))))"
+  },
+  {
+   "sent": "It was fast but dangerous , and a sudden stop could pitch the rider headfirst over the handlebars .",
+   "A": "(exists x.(_sudden(x) & _stop(x) & TrueP & _could(exists z37.(_handlebar(z37) & TrueP & _over(x,z37) & _headfirst(x) & exists z35.(_rider(z35) & TrueP & _pitch(x,z35))))) & _COMMA)(_but(\\Q.Q(\\w.TrueP,\\x._fast(x)),\\w.TrueP,\\x._dangerous(x),\\F1 F2.exis"
+  },
+  {
+   "sent": "It was fast but dangerous , and a sudden stop could pitch the rider headfirst over the handlebars .",
+   "A": "(exists x.(_sudden(x) & _stop(x) & TrueP & _could(exists z37.(_handlebar(z37) & TrueP & _over(x,z37) & _headfirst(x) & exists z35.(_rider(z35) & TrueP & _pitch(x,z35))))) & _COMMA)(_but(\\Q.Q(\\w.TrueP,\\x._fast(x)),\\w.TrueP,\\x._dangerous(x),\\F1 F2.exis"
+  },
+  {
+   "sent": "It was fast but dangerous , and a sudden stop could pitch the rider headfirst over the handlebars .",
+   "A": "(exists x.(_sudden(x) & _stop(x) & TrueP & _could(exists z71.(_handlebar(z71) & TrueP & _over(x,z71) & _headfirst(x) & exists z69.(_rider(z69) & TrueP & _pitch(x,z69))))) & _COMMA)(_but(\\Q.Q(\\w.TrueP,\\x._fast(x)),\\w.TrueP,\\x._dangerous(x),\\F1 F2.exis"
+  },
+  {
+   "sent": "Public libraries across the country are reinventing themselves , and many communities say they have never needed them mo",
+   "A": "(exists x.(_many(x) & _community(x) & TrueP & _say(x,exists x.(TrueP & -(_have(x) & _more(x) & exists z265.(TrueP & _need(x,z265)))))) & _COMMA)(exists x.(_public(x) & _library(x) & exists z261.(_country(z261) & TrueP & _across(x,z261)) & TrueP & _be"
+  },
+  {
+   "sent": "Public libraries across the country are reinventing themselves , and many communities say they have never needed them mo",
+   "A": "(exists x.(_many(x) & _community(x) & TrueP & _say(x,exists x.(TrueP & -(_have(x) & _more(x) & exists z265.(TrueP & _need(x,z265)))))) & _COMMA)(exists x.(_public(x) & _library(x) & exists z261.(_country(z261) & TrueP & _across(x,z261)) & TrueP & _be"
+  },
+  {
+   "sent": "Public libraries across the country are reinventing themselves , and many communities say they have never needed them mo",
+   "A": "(exists x.(_many(x) & _community(x) & TrueP & _say(x,exists x.(TrueP & -(_have(x) & _more(x) & exists z313.(TrueP & _need(x,z313)))))) & _COMMA)(exists x.(_public(x) & _library(x) & exists z309.(_country(z309) & TrueP & _across(x,z309)) & TrueP & _be"
+  },
+  {
+   "sent": "Much of the work is about information .",
+   "A": "exists x.(_much(x) & exists z584.(_work(z584) & TrueP & _of(x,z584)) & TrueP & exists z585.(_information(z585) & TrueP & _about(x,z585)))"
+  },
+  {
+   "sent": "Much of the work is about information .",
+   "A": "exists x.(_much(x) & exists z584.(_work(z584) & TrueP & _of(x,z584)) & TrueP & exists z585.(_information(z585) & TrueP & _about(x,z585)))"
+  },
+  {
+   "sent": "Much of the work is about information .",
+   "A": "exists x.(_much(x) & exists z584.(_work(z584) & TrueP & _of(x,z584)) & TrueP & exists z585.(_information(z585) & TrueP & _about(x,z585)))"
+  }
+ ]
+}

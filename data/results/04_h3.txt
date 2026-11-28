@@ -1,0 +1,92 @@
+                parse_ok  lift_ok
+register model                   
+R1       M1          1.0    0.527
+         M2          1.0    0.397
+         M3          1.0    0.457
+         M4          1.0    0.540
+R2       M1          1.0    0.462
+         M2          1.0    0.422
+         M3          1.0    0.379
+         M4          1.0    0.437
+R3       M1          1.0    0.353
+         M2          1.0    0.351
+         M3          1.0    0.353
+         M4          1.0    0.348
+R4       M1          1.0    0.185
+         M2          1.0    0.293
+         M3          1.0    0.222
+         M4          1.0    0.382
+R5       M1          1.0    0.422
+         M2          1.0    0.482
+         M3          1.0    0.514
+         M4          1.0    0.325
+
+== mixed-effects (lift_ok), variational Bayes ==
+                   Binomial Mixed GLM Results
+================================================================
+                  Type Post. Mean Post. SD   SD  SD (LB) SD (UB)
+----------------------------------------------------------------
+Intercept            M    -0.3991   0.0406                      
+C(register)[T.R2]    M    -0.3991   0.0838                      
+C(register)[T.R3]    M    -0.6498   0.0896                      
+C(register)[T.R4]    M    -0.4581   0.1156                      
+C(register)[T.R5]    M    -0.4309   0.0880                      
+C(model)[T.M2]       M     0.1398   0.0870                      
+C(model)[T.M3]       M     0.4996   0.0836                      
+C(model)[T.M4]       M     0.6982   0.0850                      
+z_len                M    -0.8919   0.0447                      
+topic                V    -1.4634   0.1442 0.231   0.173   0.309
+================================================================
+Parameter types are mean structure (M) and variance structure
+(V)
+Variance parameters are modeled as log standard deviations
+
+== sensitivity: GLM + topic FE + cluster-robust SE ==
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:                lift_ok   No. Observations:                 2922
+Model:                            GLM   Df Residuals:                     2889
+Model Family:                Binomial   Df Model:                           32
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -1733.7
+Date:                Mon, 23 Nov 2026   Deviance:                       3467.4
+Time:                        09:43:41   Pearson chi2:                 3.00e+03
+No. Iterations:                     4   Pseudo R-squ. (CS):             0.1492
+Covariance Type:              cluster                                         
+===================================================================================================================
+                                                      coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------
+Intercept                                          -0.0373      0.238     -0.157      0.875      -0.503       0.428
+C(register)[T.R2]                                  -0.4001      0.113     -3.535      0.000      -0.622      -0.178
+C(register)[T.R3]                                  -0.6432      0.124     -5.183      0.000      -0.886      -0.400
+C(register)[T.R4]                                  -0.4429      0.143     -3.093      0.002      -0.724      -0.162
+C(register)[T.R5]                                  -0.4133      0.127     -3.248      0.001      -0.663      -0.164
+C(model)[T.M2]                                      0.1569      0.106      1.485      0.138      -0.050       0.364
+C(model)[T.M3]                                      0.4833      0.109      4.439      0.000       0.270       0.697
+C(model)[T.M4]                                      0.6824      0.118      5.802      0.000       0.452       0.913
+C(topic)[T.coffee cultivation at high altitude]    -0.5212      0.308     -1.692      0.091      -1.125       0.083
+C(topic)[T.container shipping]                     -0.4642      0.252     -1.844      0.065      -0.958       0.029
+C(topic)[T.coral reef ecosystems]                  -0.2530      0.275     -0.920      0.357      -0.792       0.286
+C(topic)[T.fermentation in food preservation]      -0.3239      0.246     -1.318      0.187      -0.806       0.158
+C(topic)[T.glacier retreat in the Alps]            -0.2802      0.287     -0.978      0.328      -0.842       0.281
+C(topic)[T.high-speed rail networks]               -1.0346      0.345     -3.002      0.003      -1.710      -0.359
+C(topic)[T.migratory bird navigation]              -0.0685      0.266     -0.257      0.797      -0.591       0.454
+C(topic)[T.modernizing electric grids]             -0.6902      0.273     -2.526      0.012      -1.226      -0.155
+C(topic)[T.offshore wind turbines]                 -0.1951      0.247     -0.789      0.430      -0.680       0.290
+C(topic)[T.olive oil production]                   -0.1731      0.253     -0.685      0.493      -0.668       0.322
+C(topic)[T.satellite navigation systems]           -0.5460      0.348     -1.567      0.117      -1.229       0.137
+C(topic)[T.seawater desalination]                  -0.3977      0.241     -1.648      0.099      -0.871       0.075
+C(topic)[T.sleep and memory consolidation]         -0.2235      0.272     -0.821      0.411      -0.757       0.310
+C(topic)[T.sourdough bread baking]                 -0.2042      0.282     -0.724      0.469      -0.757       0.348
+C(topic)[T.the James Webb Space Telescope]          0.1503      0.308      0.488      0.626      -0.454       0.754
+C(topic)[T.the Mediterranean diet]                 -0.4763      0.242     -1.969      0.049      -0.950      -0.002
+C(topic)[T.the craft of violin making]             -0.7974      0.277     -2.881      0.004      -1.340      -0.255
+C(topic)[T.the history of the bicycle]             -0.3318      0.312     -1.064      0.288      -0.943       0.280
+C(topic)[T.the invention of the printing press]    -0.3399      0.278     -1.221      0.222      -0.886       0.206
+C(topic)[T.the restoration of wetlands]            -0.3955      0.285     -1.389      0.165      -0.953       0.162
+C(topic)[T.the role of public libraries]           -0.6047      0.332     -1.820      0.069      -1.256       0.046
+C(topic)[T.tidal energy generation]                 0.2654      0.306      0.866      0.386      -0.335       0.866
+C(topic)[T.urban beekeeping]                       -0.5673      0.284     -1.996      0.046      -1.124      -0.010
+C(topic)[T.volcanic soils and agriculture]         -0.9084      0.288     -3.156      0.002      -1.473      -0.344
+z_len                                              -0.8953      0.050    -17.829      0.000      -0.994      -0.797
+===================================================================================================================

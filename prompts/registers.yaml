@@ -1,0 +1,31 @@
+# Register prompt templates (protocol section 1). {topic} is filled from
+# prompts/topics.txt. Ordered R1 (closest to CCGbank newswire) .. R5
+# (farthest); the ordering is pre-registered and frozen.
+R1:
+  name: news_encyclopedic
+  template: >
+    Write a short news-style report (about 250 words) on {topic}.
+    Plain running prose, no headline, no lists.
+R2:
+  name: explanatory
+  template: >
+    Explain to a general reader, in about 250 words of plain running prose,
+    how {topic} works and why it matters. No lists, no headings.
+R3:
+  name: argumentative
+  template: >
+    In about 250 words of plain running prose, make the case that {topic}
+    deserves more public attention and investment than it currently
+    receives. No lists, no headings.
+R4:
+  name: technical_scientific
+  template: >
+    Write the background paragraph of a scientific article on {topic},
+    in about 250 words, in the register of a journal abstract. Plain
+    running prose, no citations, no lists.
+R5:
+  name: conversational
+  template: >
+    Write a casual, chatty message (about 200 words) to a friend telling
+    them about {topic} and what you find interesting about it. Informal
+    tone, but write in full sentences, no emoji, no lists.

@@ -1,0 +1,19 @@
+{
+  "sentences": 500,
+  "sentences_reduced_to_1best_excluded": 7,
+  "pairs_by_kind_level": {
+    "genuine/DISTINCT": 56198,
+    "genuine/ILL_TYPED": 2160,
+    "genuine/REWRITE": 295,
+    "genuine/STRICT": 3961,
+    "genuine/UNPARSEABLE": 599,
+    "spurious/DISTINCT": 65814,
+    "spurious/ILL_TYPED": 1934,
+    "spurious/REWRITE": 72,
+    "spurious/STRICT": 11742,
+    "spurious/UNPARSEABLE": 678
+  },
+  "M_H1a_strict": 0.15125985469160613,
+  "M_H1a_welltyped_rewrite": 0.1521873550780646,
+  "M_H1_illtyped_rate": 0.02410269192422732
+}

@@ -1,0 +1,76 @@
+{
+  "arity_1_properties": {
+    "n": 13720,
+    "top1_mean_lead": 0.364,
+    "top1_frac_positive": 0.704,
+    "best_eq_mean_lead": 0.367,
+    "best_eq_frac_positive": 0.713,
+    "frac_lexically_saturated": 0.13
+  },
+  "arity_2plus_relations": {
+    "n": 3700,
+    "top1_mean_lead": 0.118,
+    "top1_frac_positive": 0.242,
+    "best_eq_mean_lead": 0.118,
+    "best_eq_frac_positive": 0.243,
+    "frac_lexically_saturated": 0.0
+  },
+  "composed_only_arity_1": {
+    "n": 11935,
+    "top1_mean_lead": 0.345,
+    "top1_frac_positive": 0.673,
+    "best_eq_mean_lead": 0.348,
+    "best_eq_frac_positive": 0.684,
+    "frac_lexically_saturated": 0.0
+  },
+  "composed_only_arity_2plus": {
+    "n": 3700,
+    "top1_mean_lead": 0.118,
+    "top1_frac_positive": 0.242,
+    "best_eq_mean_lead": 0.118,
+    "best_eq_frac_positive": 0.243,
+    "frac_lexically_saturated": 0.0
+  },
+  "relations_by_register": {
+    "R1": {
+      "n": 1015,
+      "top1_mean_lead": 0.125,
+      "top1_frac_positive": 0.256,
+      "best_eq_mean_lead": 0.125,
+      "best_eq_frac_positive": 0.258,
+      "frac_lexically_saturated": 0.0
+    },
+    "R2": {
+      "n": 845,
+      "top1_mean_lead": 0.101,
+      "top1_frac_positive": 0.207,
+      "best_eq_mean_lead": 0.101,
+      "best_eq_frac_positive": 0.208,
+      "frac_lexically_saturated": 0.0
+    },
+    "R3": {
+      "n": 634,
+      "top1_mean_lead": 0.122,
+      "top1_frac_positive": 0.241,
+      "best_eq_mean_lead": 0.122,
+      "best_eq_frac_positive": 0.241,
+      "frac_lexically_saturated": 0.0
+    },
+    "R4": {
+      "n": 414,
+      "top1_mean_lead": 0.168,
+      "top1_frac_positive": 0.341,
+      "best_eq_mean_lead": 0.168,
+      "best_eq_frac_positive": 0.341,
+      "frac_lexically_saturated": 0.0
+    },
+    "R5": {
+      "n": 792,
+      "top1_mean_lead": 0.097,
+      "top1_frac_positive": 0.208,
+      "best_eq_mean_lead": 0.098,
+      "best_eq_frac_positive": 0.211,
+      "frac_lexically_saturated": 0.0
+    }
+  }
+}

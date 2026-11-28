@@ -1,0 +1,6 @@
+{
+  "n_prefixes": 9779,
+  "M_H2a_connectedness": 1.0,
+  "M_H2c_supertag_stability": 0.2032927702219041,
+  "note": "Route A: connectedness under a permissive root list; stability via supertag-prefix agreement with the final parse. Route B (incremental parser) refines both."
+}

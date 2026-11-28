@@ -1,0 +1,56 @@
+{
+ "subsample_lift_rate": {
+  "primary": 0.41,
+  "event": 0.974
+ },
+ "reparse_sample": {
+  "primary": {
+   "sentences": 15,
+   "lifted": 0,
+   "error_messages": {
+    "Failed to parse (exists x.(TrueP & _why(x) & _get(x)) & _COMMA)(exists x.(_japan(x) & _\u2019s(x) & _shinkansen(x) & TrueP & ": 1,
+    "Failed to parse (_anthropogenic(\\x.(_infrastructure(x) & _development(x))) & _climate(\\x.(_infrastructure(x) & _developm": 1,
+    "Failed to parse \\FN.exists x.(_everyday(x) & _good(x) & x(\\w.TrueP,\\zN.(_vastly(zN) & _cheap(zN))) & FN(x)). Error: 'x' ": 1,
+    "Failed to parse (_regulator(\\x._manufacturer(x)) & _COMMA(\\x._manufacturer(x)))(\\x._utility(x)). Error: The function '(_": 1,
+    "Failed to parse (_little(\\x.(_fragmented(x) & _datum(x) & _system(x))) & _spare(\\x.(_fragmented(x) & _datum(x) & _system": 1,
+    "Failed to parse \\XN x.(_wild(x) & ((_specialist(_COMMA) & _COMMA(\\F x.(_solitary(x) & F(x)),_COMMA))(XN))(x)). Error: Th": 1,
+    "Failed to parse \\x.(_fragile(x) & _short(x) & (_term(_HYPHEN) & _experience(_HYPHEN))(x)). Error: The function '(_term(_": 1,
+    "Failed to parse \\x.(_vast(x) & (_untapped(_COMMA) & _wind(_COMMA) & _potential(_COMMA))(x)). Error: The function '(_unta": 1,
+    "Failed to parse \\x.(_more(x) & _resilient(x) & (_sustainable(_COMMA) & _economic(_COMMA) & _future(_COMMA))(x)). Error: ": 1,
+    "Failed to parse \\XN x.(_make(x) & (_well(XN) & _COMMA(XN))(x)). Error: The function '(_well(XN) & _COMMA(XN))' is not a ": 1,
+    "Failed to parse \\FN.(_COMMA(\\FN FN.exists x.(((_impoundment(x) & _lagoon(x)) | (_engineer(x) & _barrage(x))) & FN(x) & F": 1,
+    "Failed to parse \\FN FN.exists x.((_rise(_COMMA(\\x._heat(x))) & _cost(_COMMA(\\x._heat(x))) & _water(_COMMA(\\x._heat(x))) ": 1,
+    "Failed to parse (_because(exists x.(TrueP & _too(x) & exists zN.(_bird(zN) & TrueP & _love(x,zN))),exists x.(TrueP & _th": 1,
+    "Failed to parse (_time(\\x._navigation(x)) & _datum(\\x._navigation(x)) & _COMMA(\\x._navigation(x)))(\\x._positioning(x)). ": 1,
+    "Failed to parse (exists x.(_single(x) & _rotation(x) & TrueP & _although(exists zN.(TrueP & _obviously(zN) & _depend(zN)": 1
+   },
+   "stderr_tail": []
+  },
+  "event": {
+   "sentences": 15,
+   "lifted": 13,
+   "error_messages": {
+    "Failed to parse \\XN x.((_COMMA(\\F x.(F(x) & _solitary(x)),XN) & _specialist(XN))(x) & _wild(x)). Error: The function '(_": 1,
+    "Failed to parse \\FN FN.exists x.(_pressure(x) & _grow(x) & exists zN.(_cost(zN) & _rise(zN) & _shortage(zN) & _water(zN)": 1
+   },
+   "stderr_tail": []
+  }
+ },
+ "sample_sentences": [
+  "Japan\u2019s Shinkansen is probably the example everyone knows, and I get why.",
+  "Despite their immense ecological and socioeconomic value, global wetland extent has declined precipitously over the past century, driven primarily by agricultural conversion, urban expansion, infrastructure development, and anthropogenic climate change.",
+  "Ultimately, this largely invisible network matters because it created the modern global economy, making everyday goods vastly cheaper, expanding consumer choice, and connecting distant factories directly to your neighborhood store.",
+  "Public attention matters because resilience requires decisions by transport operators, utilities, manufacturers, and regulators, not just space agencies.",
+  "These were not freak events but symptoms of thin margins, aging port infrastructure, fragmented data systems, and little spare capacity.",
+  "Mounting empirical evidence suggests that dense aggregations of managed honey bees may deplete finite urban nectar and pollen resources, thereby inducing exploitative competition with wild, solitary, and specialist pollinator species.",
+  "Neuroscientists studying nocturnal brain activity report that while the body rests, the mind actively sorts, strengthens, and files away information gathered throughout the waking hours, transforming fragile short-term experiences into durable long-term memories.",
+  "Consequently, the offshore wind sector is witnessing a rapid upscaling of rotor diameters and generator capacities, accompanied by a strategic expansion from nearshore fixed-bottom foundations to deep-water floating platforms to exploit vast, untapped wind potentials.",
+  "By bringing container shipping to the center of public policy and capital allocation, we are not merely upgrading ships and cranes; we are securing the arteries of global prosperity and building a more resilient, sustainable economic future.",
+  "A well-made, well-adjusted violin gives players control over tone, volume, and expression.",
+  "Conversion technologies primarily bifurcate into tidal range systems, which exploit hydrostatic head across engineered barrages or impoundment lagoons, and tidal stream arrays, which extract kinetic energy from bathymetrically accelerated currents using submerged horizontal- or vertical-axis turbines.",
+  "Olive oil production is under growing pressure from heat, water shortages and rising costs, prompting growers across the Mediterranean to rethink how they cultivate and harvest one of the region\u2019s most important crops.",
+  "I was just reading about migratory birds and how they navigate, and I thought of you because you love birds too.",
+  "Together, more than a hundred operational satellites provide the positioning, navigation, and timing data that quietly power smartphone mapping, precision agriculture, aviation, and the synchronization of global financial markets and telecommunications grids.",
+  "Some newer turbines are so enormous that a single rotation can generate a surprising amount of energy, although that obviously depends on the wind."
+ ]
+}

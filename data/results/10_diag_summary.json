@@ -1,0 +1,9 @@
+{
+ "lift_kinds": {
+  "lift_ok": 1177,
+  "sem_None": 1745
+ },
+ "nltk_error_types": {},
+ "top_fails": 1745,
+ "of_which_another_nbest_candidate_lifts": 297
+}

@@ -1,0 +1,47 @@
+# Feasibility study configuration (protocol v1, frozen before data collection)
+
+seed: 20261010
+
+# D1 — generating models. Each slot maps to (provider, model id).
+# "openai" uses OPENAI_API_KEY against api.openai.com;
+# "openrouter" uses OPENROUTER_API_KEY against openrouter.ai (one key
+# covers the Anthropic, Google and open-weights slots). Model ids were
+# verified against the live catalogs on 2026-11-15; they are logged
+# verbatim into every generation record.
+models:
+  M1: {provider: openai,     model: "gpt-6.1-sol"}
+  M2: {provider: openrouter, model: "anthropic/claude-sonnet-5.5"}
+  M3: {provider: openrouter, model: "google/gemini-4-carbon"}
+  M4: {provider: openrouter, model: "meta-llama/llama-4-maverick"}   # open-weights slot
+
+# Decoding, fixed across all models (protocol D1 note)
+decoding:
+  temperature: 0.7
+  max_tokens: 420
+
+# D2 — target sentences per (model x register) cell
+cell_target: 120
+# generations drawn per cell until target met (hard cap)
+max_generations_per_cell: 14
+
+# Registers R1..R5, pre-registered distance ordering from CCGbank newswire
+# (R1 closest ... R5 farthest). This ordering is the H3 predictor; frozen.
+registers: [R1, R2, R3, R4, R5]
+
+# Parser / lifting
+parser:
+  nbest: 25
+  # depccg English model: empty string means the DEFAULT model installed by
+  # `depccg_en download` (no --model flag is passed). Set a variant name
+  # (e.g. elmo) only if that variant has been downloaded too.
+  model: ""
+  annotator: spacy
+  templates: /opt/ccg2lambda/en/semantic_templates_en_emnlp2015.yaml   # primary (classic HOL)
+  templates_sensitivity: /opt/ccg2lambda/en/semantic_templates_en_event.yaml
+  root_cats_full: "S[dcl]|S[wq]|S[q]|S[qem]|NP"
+  # Route A prefix parsing: permissive root list (documented approximation)
+  root_cats_prefix: "S[dcl]|NP|N|S[dcl]/NP|S[dcl]\\NP|NP/N|N/N|S[dcl]/(S[dcl]\\NP)|S/S|NP[nb]/N"
+
+# Subsample sizes
+h1_h2_subsample: 500
+validation_sample: 100

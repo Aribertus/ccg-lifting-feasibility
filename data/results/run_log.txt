@@ -1,0 +1,908 @@
+===== study run started Sun Nov 22 09:05:56 CET 2026 =====
+== 0. preflight ==
+99f639c37314e1c01e940d176f6ce72ba5ecbae6a23973349ae5a70d57911f3d  data/generations.jsonl
+corpus frozen: 280 generations
+== 1. segment + filter ==
+{
+  "kept": 2922,
+  "rejected": 152,
+  "reasons": {
+    "NONDECL": 48,
+    "LEN": 82,
+    "INTERROG": 18,
+    "CODEURL": 2,
+    "DUP": 2
+  }
+}
+== 2. subsamples (seeded) ==
+subsample: 500; validation: 100
+== 3. parse full corpus, primary templates (the long step) ==
+cell M1 x R1: 201 sentences
+Traceback (most recent call last):
+  File "/work/scripts/run_parse.py", line 93, in <module>
+    main()
+  File "/work/scripts/run_parse.py", line 83, in main
+    xml = run_cell(sents, cfg, xml_path, args.templates)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/scripts/run_parse.py", line 45, in run_cell
+    proc = subprocess.run(cmd, input=text.encode(), capture_output=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 2115, in _communicate
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+===== study run started Sun Nov 22 11:23:06 CET 2026 =====
+== 0. preflight ==
+99f639c37314e1c01e940d176f6ce72ba5ecbae6a23973349ae5a70d57911f3d  data/generations.jsonl
+corpus frozen: 280 generations
+== 1. segment + filter ==
+{
+  "kept": 2922,
+  "rejected": 152,
+  "reasons": {
+    "NONDECL": 48,
+    "LEN": 82,
+    "INTERROG": 18,
+    "CODEURL": 2,
+    "DUP": 2
+  }
+}
+== 2. subsamples (seeded) ==
+subsample: 500; validation: 100
+== 3. parse full corpus, primary templates (the long step) ==
+cell 1/20  M1 x R1: 201 sentences
+    ok   20 sentences in   43.2s (2.16s/sent)
+    ok   20 sentences in   28.6s (1.43s/sent)
+    ok   20 sentences in   28.0s (1.40s/sent)
+    ok   20 sentences in   34.9s (1.75s/sent)
+    ok   20 sentences in   27.9s (1.40s/sent)
+    ok   20 sentences in   32.2s (1.61s/sent)
+    split 20 sentences (timeout>600s)
+        split 10 sentences (timeout>600s)
+            ok    5 sentences in   27.6s (5.53s/sent)
+            split 5 sentences (timeout>600s)
+                ok    2 sentences in   17.5s (8.75s/sent)
+                split 3 sentences (timeout>600s)
+                    ok    1 sentences in   15.8s (15.85s/sent)
+                    split 2 sentences (timeout>600s)
+                        ok    1 sentences in   20.5s (20.45s/sent)
+Traceback (most recent call last):
+  File "/work/scripts/run_parse.py", line 181, in <module>
+    main()
+  File "/work/scripts/run_parse.py", line 165, in main
+    pairs = parse_chunk(sents[i:i + args.chunk], cmd, args.timeout,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/scripts/run_parse.py", line 119, in parse_chunk
+    return (parse_chunk(sents[:mid], cmd, timeout, cache_dir, failures, depth + 1)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/scripts/run_parse.py", line 120, in parse_chunk
+    + parse_chunk(sents[mid:], cmd, timeout, cache_dir, failures, depth + 1))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/scripts/run_parse.py", line 120, in parse_chunk
+    + parse_chunk(sents[mid:], cmd, timeout, cache_dir, failures, depth + 1))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/scripts/run_parse.py", line 120, in parse_chunk
+    + parse_chunk(sents[mid:], cmd, timeout, cache_dir, failures, depth + 1))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 1 more time]
+  File "/work/scripts/run_parse.py", line 94, in parse_chunk
+    out, reason = call_depccg(cmd, text, timeout)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/scripts/run_parse.py", line 64, in call_depccg
+    out, err = proc.communicate(text.encode(), timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/subprocess.py", line 2115, in _communicate
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+===== study run started Sun Nov 22 15:35:22 CET 2026 =====
+== 0. preflight ==
+99f639c37314e1c01e940d176f6ce72ba5ecbae6a23973349ae5a70d57911f3d  data/generations.jsonl
+corpus frozen: 280 generations
+== 1. segment + filter ==
+{
+  "kept": 2922,
+  "rejected": 152,
+  "reasons": {
+    "NONDECL": 48,
+    "LEN": 82,
+    "INTERROG": 18,
+    "CODEURL": 2,
+    "DUP": 2
+  }
+}
+== 2. subsamples (seeded) ==
+subsample: 500; validation: 100
+== 3. parse full corpus, primary templates (the long step) ==
+cell 1/20  M1 x R1: 201 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                split 3 sentences (timeout>55s)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M1:R1:09:0 ok (timeout>45s at 25-best)
+        ok   10 sentences in   24.8s (2.48s/sent)
+    ok   20 sentences in   42.0s (2.10s/sent)
+    ok   20 sentences in   48.1s (2.40s/sent)
+    ok   20 sentences in   46.9s (2.35s/sent)
+    ok    1 sentences in   12.6s (12.61s/sent)
+  cell done; 74.7 min elapsed
+cell 2/20  M1 x R2: 212 sentences
+    ok   20 sentences in   36.9s (1.84s/sent)
+    ok   20 sentences in   60.7s (3.04s/sent)
+    ok   20 sentences in 9778.6s (488.93s/sent)
+    ok   20 sentences in   28.2s (1.41s/sent)
+    ok   20 sentences in   19.9s (0.99s/sent)
+    ok   20 sentences in   24.5s (1.23s/sent)
+    ok   20 sentences in   39.6s (1.98s/sent)
+    ok   20 sentences in   20.5s (1.02s/sent)
+    ok   20 sentences in   17.7s (0.88s/sent)
+    ok   20 sentences in   34.9s (1.75s/sent)
+    ok   12 sentences in   16.9s (1.41s/sent)
+  cell done; 242.7 min elapsed
+cell 3/20  M1 x R3: 201 sentences
+    ok   20 sentences in   34.5s (1.73s/sent)
+    ok   20 sentences in   23.2s (1.16s/sent)
+    ok   20 sentences in   21.5s (1.08s/sent)
+    ok   20 sentences in   36.0s (1.80s/sent)
+    ok   20 sentences in   30.9s (1.54s/sent)
+    ok   20 sentences in   24.1s (1.21s/sent)
+    ok   20 sentences in   28.5s (1.42s/sent)
+    ok   20 sentences in   26.2s (1.31s/sent)
+    ok   20 sentences in   20.4s (1.02s/sent)
+    ok   20 sentences in   22.3s (1.11s/sent)
+    ok    1 sentences in    6.2s (6.17s/sent)
+  cell done; 247.3 min elapsed
+cell 4/20  M1 x R4: 135 sentences
+    ok   20 sentences in   34.2s (1.71s/sent)
+    ok   20 sentences in   22.4s (1.12s/sent)
+    ok   20 sentences in   45.2s (2.26s/sent)
+    ok   20 sentences in   23.3s (1.16s/sent)
+    ok   20 sentences in   29.8s (1.49s/sent)
+    ok   20 sentences in   25.4s (1.27s/sent)
+    ok   15 sentences in   23.4s (1.56s/sent)
+  cell done; 250.8 min elapsed
+cell 5/20  M1 x R5: 166 sentences
+    ok   20 sentences in   29.5s (1.47s/sent)
+    ok   20 sentences in   25.8s (1.29s/sent)
+    ok   20 sentences in   33.5s (1.67s/sent)
+    ok   20 sentences in   21.1s (1.05s/sent)
+    ok   20 sentences in   31.3s (1.56s/sent)
+    ok   20 sentences in   26.9s (1.35s/sent)
+    ok   20 sentences in   27.0s (1.35s/sent)
+    ok   20 sentences in   30.8s (1.54s/sent)
+    ok    6 sentences in   11.1s (1.85s/sent)
+  cell done; 254.7 min elapsed
+cell 6/20  M2 x R1: 131 sentences
+    ok   20 sentences in  108.7s (5.43s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   11.3s (2.25s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    6.6s (3.31s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    6.2s (6.18s/sent)
+                    split 2 sentences (timeout>50s)
+                        ok    1 sentences in    6.4s (6.36s/sent)
+                        1-best fallback M2:R1:03:7 ok (timeout>45s at 25-best)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M2:R1:03:8 ok (timeout>45s at 25-best)
+                    ok    1 sentences in    8.5s (8.45s/sent)
+                ok    3 sentences in   11.9s (3.95s/sent)
+            ok    5 sentences in   22.2s (4.44s/sent)
+    ok   20 sentences in   49.0s (2.45s/sent)
+    ok   20 sentences in   36.0s (1.80s/sent)
+    ok   20 sentences in   39.9s (2.00s/sent)
+    ok   20 sentences in   57.1s (2.85s/sent)
+    ok   11 sentences in   62.2s (5.65s/sent)
+  cell done; 273.7 min elapsed
+cell 7/20  M2 x R2: 147 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   19.0s (3.80s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M2:R2:00:5 ok (timeout>45s at 25-best)
+                    ok    1 sentences in   12.9s (12.92s/sent)
+                ok    3 sentences in   12.5s (4.15s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   19.3s (3.86s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   16.4s (8.19s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M2:R2:01:6 ok (timeout>45s at 25-best)
+                    ok    2 sentences in   13.1s (6.56s/sent)
+    ok   20 sentences in   53.6s (2.68s/sent)
+    ok   20 sentences in   62.8s (3.14s/sent)
+    ok   20 sentences in   45.3s (2.27s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    6.1s (3.06s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M2:R2:07:9 ok (timeout>45s at 25-best)
+                    ok    2 sentences in    7.1s (3.57s/sent)
+            ok    5 sentences in    9.0s (1.79s/sent)
+        ok   10 sentences in   13.9s (1.39s/sent)
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   15.8s (1.58s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   12.4s (2.48s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    7.7s (3.83s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    6.2s (6.24s/sent)
+                    split 2 sentences (timeout>50s)
+                        ok    1 sentences in    6.3s (6.34s/sent)
+                        1-best fallback M2:R2:11:5 ok (timeout>45s at 25-best)
+    ok   20 sentences in   20.9s (1.04s/sent)
+    ok    7 sentences in   13.9s (1.99s/sent)
+  cell done; 305.5 min elapsed
+cell 8/20  M2 x R3: 131 sentences
+    ok   20 sentences in   22.2s (1.11s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   12.0s (2.40s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M2:R3:02:4 ok (timeout>45s at 25-best)
+                    ok    1 sentences in    5.2s (5.23s/sent)
+                ok    3 sentences in    6.7s (2.22s/sent)
+        ok   10 sentences in   19.9s (1.99s/sent)
+    ok   20 sentences in   25.3s (1.26s/sent)
+    ok   20 sentences in   23.3s (1.16s/sent)
+    ok   20 sentences in   27.0s (1.35s/sent)
+    ok   20 sentences in   80.9s (4.04s/sent)
+    ok   11 sentences in   13.7s (1.25s/sent)
+  cell done; 377.4 min elapsed
+cell 9/20  M2 x R4: 82 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   14.8s (7.39s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    7.3s (7.25s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M2:R4:00:4 ok (timeout>45s at 25-best)
+                        ok    1 sentences in   10.8s (10.83s/sent)
+            ok    5 sentences in   24.9s (4.99s/sent)
+        ok   10 sentences in   42.6s (4.26s/sent)
+    ok   20 sentences in  103.9s (5.20s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   26.0s (5.20s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    ok    1 sentences in    7.8s (7.78s/sent)
+                    1-best fallback M2:R4:07:2 ok (timeout>45s at 25-best)
+                ok    3 sentences in   10.8s (3.59s/sent)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M2:R4:08:1 ok (timeout>45s at 25-best)
+                    ok    1 sentences in    6.0s (5.99s/sent)
+                ok    3 sentences in    7.8s (2.61s/sent)
+            ok    5 sentences in   14.2s (2.83s/sent)
+    ok   20 sentences in   33.1s (1.65s/sent)
+    ok    2 sentences in   13.8s (6.89s/sent)
+  cell done; 458.7 min elapsed
+cell 10/20  M2 x R5: 168 sentences
+    ok   20 sentences in   76.6s (3.83s/sent)
+    ok   20 sentences in   25.5s (1.27s/sent)
+    ok   20 sentences in   67.1s (3.36s/sent)
+    ok   20 sentences in   85.1s (4.25s/sent)
+    ok   20 sentences in   28.9s (1.44s/sent)
+    ok   20 sentences in   29.1s (1.45s/sent)
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   14.5s (1.45s/sent)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    8.5s (4.27s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    5.7s (5.65s/sent)
+                    split 2 sentences (timeout>50s)
+                        ok    1 sentences in    5.6s (5.58s/sent)
+                        1-best fallback M2:R5:11:5 ok (timeout>45s at 25-best)
+            ok    5 sentences in   10.3s (2.06s/sent)
+    ok   20 sentences in   74.4s (3.72s/sent)
+    ok    8 sentences in   20.5s (2.56s/sent)
+  cell done; 473.8 min elapsed
+cell 11/20  M3 x R1: 140 sentences
+    ok   20 sentences in   39.1s (1.95s/sent)
+    ok   20 sentences in   42.9s (2.15s/sent)
+    ok   20 sentences in   47.7s (2.38s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    ok    1 sentences in    7.1s (7.09s/sent)
+                    1-best fallback M3:R1:05:10 ok (timeout>45s at 25-best)
+                ok    3 sentences in   28.0s (9.33s/sent)
+            ok    5 sentences in   14.2s (2.83s/sent)
+        ok   10 sentences in   35.8s (3.58s/sent)
+    ok   20 sentences in   34.4s (1.72s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M3:R1:09:9 ok (timeout>45s at 25-best)
+                    ok    1 sentences in    8.9s (8.93s/sent)
+                ok    3 sentences in    9.1s (3.02s/sent)
+            ok    5 sentences in   16.8s (3.37s/sent)
+        ok   10 sentences in   22.1s (2.21s/sent)
+    ok   20 sentences in   48.5s (2.42s/sent)
+  cell done; 493.0 min elapsed
+cell 12/20  M3 x R2: 161 sentences
+    ok   20 sentences in   37.1s (1.86s/sent)
+    ok   20 sentences in   23.8s (1.19s/sent)
+    ok   20 sentences in   26.2s (1.31s/sent)
+    ok   20 sentences in   24.0s (1.20s/sent)
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   29.9s (2.99s/sent)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M3:R2:07:6 ok (timeout>45s at 25-best)
+                    ok    1 sentences in    6.9s (6.87s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    7.4s (7.44s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M3:R2:07:9 ok (timeout>45s at 25-best)
+                        ok    1 sentences in    6.1s (6.11s/sent)
+            ok    5 sentences in   10.7s (2.13s/sent)
+    ok   20 sentences in   35.7s (1.78s/sent)
+    ok   20 sentences in   40.4s (2.02s/sent)
+    ok   20 sentences in   46.0s (2.30s/sent)
+    1-best fallback M3:R2:13:8 ok (timeout>45s at 25-best)
+  cell done; 963.2 min elapsed
+cell 13/20  M3 x R3: 150 sentences
+    ok   20 sentences in   38.8s (1.94s/sent)
+    ok   20 sentences in   53.3s (2.67s/sent)
+    ok   20 sentences in   34.9s (1.75s/sent)
+    ok   20 sentences in   44.6s (2.23s/sent)
+    ok   20 sentences in   36.7s (1.84s/sent)
+    ok   20 sentences in   38.3s (1.91s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   14.2s (2.84s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    9.9s (4.97s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M3:R3:11:6 ok (timeout>45s at 25-best)
+                    ok    2 sentences in    8.9s (4.46s/sent)
+        ok   10 sentences in   23.2s (2.32s/sent)
+    ok   10 sentences in   16.4s (1.64s/sent)
+  cell done; 1019.7 min elapsed
+cell 14/20  M3 x R4: 108 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   17.7s (3.55s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M3:R4:00:5 ok (timeout>45s at 25-best)
+                    ok    1 sentences in    8.1s (8.11s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    7.7s (7.70s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M3:R4:00:8 ok (timeout>45s at 25-best)
+                        ok    1 sentences in    7.7s (7.67s/sent)
+        ok   10 sentences in   26.6s (2.66s/sent)
+    ok   20 sentences in   32.7s (1.63s/sent)
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   21.0s (2.10s/sent)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    ok    1 sentences in   30.8s (30.82s/sent)
+                    1-best fallback M3:R4:06:4 ok (timeout>45s at 25-best)
+                ok    3 sentences in   10.9s (3.63s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   14.0s (6.98s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M3:R4:07:4 ok (timeout>45s at 25-best)
+                    ok    2 sentences in   10.1s (5.05s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   20.0s (4.00s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   10.3s (5.16s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    7.6s (7.63s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M3:R4:08:7 ok (timeout>45s at 25-best)
+                        ok    1 sentences in    8.0s (7.96s/sent)
+        ok   10 sentences in   18.2s (1.82s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   35.5s (17.76s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    8.6s (8.57s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M3:R4:10:6 ok (timeout>45s at 25-best)
+                        ok    1 sentences in    7.7s (7.72s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   12.2s (6.09s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M3:R4:11:2 ok (timeout>45s at 25-best)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M3:R4:11:3 ok (timeout>45s at 25-best)
+                        ok    1 sentences in   31.2s (31.15s/sent)
+        ok   10 sentences in   25.3s (2.53s/sent)
+    ok    8 sentences in  570.2s (71.27s/sent)
+  cell done; 1073.9 min elapsed
+cell 15/20  M3 x R5: 140 sentences
+    ok   20 sentences in   37.0s (1.85s/sent)
+    ok   20 sentences in   61.0s (3.05s/sent)
+    ok   20 sentences in   72.7s (3.64s/sent)
+    ok   20 sentences in   40.4s (2.02s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   10.1s (5.06s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M3:R5:08:2 ok (timeout>45s at 25-best)
+                    ok    2 sentences in    8.5s (4.25s/sent)
+            ok    5 sentences in   11.9s (2.38s/sent)
+        ok   10 sentences in   26.0s (2.60s/sent)
+    ok   20 sentences in   35.1s (1.76s/sent)
+    ok   20 sentences in   40.9s (2.05s/sent)
+  cell done; 1086.4 min elapsed
+cell 16/20  M4 x R1: 150 sentences
+    ok   20 sentences in   43.7s (2.19s/sent)
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   26.7s (2.67s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   15.6s (3.12s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    1-best fallback M4:R1:03:1 ok (timeout>45s at 25-best)
+                    ok    1 sentences in    6.2s (6.22s/sent)
+                ok    3 sentences in   10.9s (3.62s/sent)
+    ok   20 sentences in   41.6s (2.08s/sent)
+    ok   20 sentences in   50.1s (2.50s/sent)
+    ok   20 sentences in   48.1s (2.41s/sent)
+    ok   20 sentences in   57.0s (2.85s/sent)
+    ok   20 sentences in   43.3s (2.17s/sent)
+    ok   10 sentences in   26.4s (2.64s/sent)
+  cell done; 1099.3 min elapsed
+cell 17/20  M4 x R2: 142 sentences
+    ok   20 sentences in   44.3s (2.21s/sent)
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   29.4s (2.94s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   14.8s (2.96s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    8.2s (4.09s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    9.6s (9.61s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M4:R2:03:6 ok (timeout>45s at 25-best)
+                        ok    1 sentences in    6.2s (6.22s/sent)
+    ok   20 sentences in   43.8s (2.19s/sent)
+    ok   20 sentences in   74.2s (3.71s/sent)
+    ok   20 sentences in   70.6s (3.53s/sent)
+    ok   20 sentences in   74.1s (3.70s/sent)
+    ok   20 sentences in   84.9s (4.24s/sent)
+    ok    2 sentences in   13.3s (6.64s/sent)
+  cell done; 1114.7 min elapsed
+cell 18/20  M4 x R3: 138 sentences
+    ok   20 sentences in   67.2s (3.36s/sent)
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    9.2s (4.58s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M4:R3:02:3 ok (timeout>45s at 25-best)
+                    ok    2 sentences in    8.1s (4.03s/sent)
+            ok    5 sentences in   11.6s (2.33s/sent)
+        ok   10 sentences in   28.0s (2.80s/sent)
+    ok   20 sentences in   33.0s (1.65s/sent)
+    ok   20 sentences in   33.4s (1.67s/sent)
+    ok   20 sentences in   37.0s (1.85s/sent)
+    ok   20 sentences in   40.6s (2.03s/sent)
+    ok   18 sentences in   25.7s (1.43s/sent)
+  cell done; 1126.4 min elapsed
+cell 19/20  M4 x R4: 102 sentences
+    ok   20 sentences in   26.2s (1.31s/sent)
+    ok   20 sentences in   39.4s (1.97s/sent)
+    ok   20 sentences in   60.2s (3.01s/sent)
+    ok   20 sentences in   42.5s (2.12s/sent)
+    ok   20 sentences in   36.7s (1.83s/sent)
+    ok    2 sentences in    7.6s (3.82s/sent)
+  cell done; 1130.0 min elapsed
+cell 20/20  M4 x R5: 117 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   10.5s (5.24s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M4:R5:00:2 ok (timeout>45s at 25-best)
+                    ok    2 sentences in    7.3s (3.66s/sent)
+            ok    5 sentences in   15.5s (3.10s/sent)
+        ok   10 sentences in   15.3s (1.53s/sent)
+    ok   20 sentences in   55.5s (2.77s/sent)
+    ok   20 sentences in   48.7s (2.44s/sent)
+    ok   20 sentences in   39.6s (1.98s/sent)
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   17.3s (1.73s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   22.0s (4.41s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    ok    1 sentences in    8.5s (8.51s/sent)
+                    1-best fallback M4:R5:11:4 ok (timeout>45s at 25-best)
+                ok    3 sentences in   12.3s (4.11s/sent)
+    ok   17 sentences in   27.4s (1.61s/sent)
+  cell done; 1148.0 min elapsed
+PARSE DONE: 2922 parsed (2890 at 25-best, 32 reduced to 1-best), 0 lift failures -> data/parsed_failures.jsonl; 1148.0 min total
+== 4. H3: coverage by register and model ==
+                parse_ok  lift_ok
+register model                   
+R1       M1          1.0    0.527
+         M2          1.0    0.397
+         M3          1.0    0.457
+         M4          1.0    0.540
+R2       M1          1.0    0.462
+         M2          1.0    0.422
+         M3          1.0    0.379
+         M4          1.0    0.437
+R3       M1          1.0    0.353
+         M2          1.0    0.351
+         M3          1.0    0.353
+         M4          1.0    0.348
+R4       M1          1.0    0.185
+         M2          1.0    0.293
+         M3          1.0    0.222
+         M4          1.0    0.382
+R5       M1          1.0    0.422
+         M2          1.0    0.482
+         M3          1.0    0.514
+         M4          1.0    0.325
+
+== mixed-effects (lift_ok), variational Bayes ==
+                   Binomial Mixed GLM Results
+================================================================
+                  Type Post. Mean Post. SD   SD  SD (LB) SD (UB)
+----------------------------------------------------------------
+Intercept            M    -0.3991   0.0406                      
+C(register)[T.R2]    M    -0.3991   0.0838                      
+C(register)[T.R3]    M    -0.6498   0.0896                      
+C(register)[T.R4]    M    -0.4581   0.1156                      
+C(register)[T.R5]    M    -0.4309   0.0880                      
+C(model)[T.M2]       M     0.1398   0.0870                      
+C(model)[T.M3]       M     0.4996   0.0836                      
+C(model)[T.M4]       M     0.6982   0.0850                      
+z_len                M    -0.8919   0.0447                      
+topic                V    -1.4634   0.1442 0.231   0.173   0.309
+================================================================
+Parameter types are mean structure (M) and variance structure
+(V)
+Variance parameters are modeled as log standard deviations
+
+== sensitivity: GLM + topic FE + cluster-robust SE ==
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:                lift_ok   No. Observations:                 2922
+Model:                            GLM   Df Residuals:                     2889
+Model Family:                Binomial   Df Model:                           32
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -1733.7
+Date:                Mon, 23 Nov 2026   Deviance:                       3467.4
+Time:                        09:43:41   Pearson chi2:                 3.00e+03
+No. Iterations:                     4   Pseudo R-squ. (CS):             0.1492
+Covariance Type:              cluster                                         
+===================================================================================================================
+                                                      coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------
+Intercept                                          -0.0373      0.238     -0.157      0.875      -0.503       0.428
+C(register)[T.R2]                                  -0.4001      0.113     -3.535      0.000      -0.622      -0.178
+C(register)[T.R3]                                  -0.6432      0.124     -5.183      0.000      -0.886      -0.400
+C(register)[T.R4]                                  -0.4429      0.143     -3.093      0.002      -0.724      -0.162
+C(register)[T.R5]                                  -0.4133      0.127     -3.248      0.001      -0.663      -0.164
+C(model)[T.M2]                                      0.1569      0.106      1.485      0.138      -0.050       0.364
+C(model)[T.M3]                                      0.4833      0.109      4.439      0.000       0.270       0.697
+C(model)[T.M4]                                      0.6824      0.118      5.802      0.000       0.452       0.913
+C(topic)[T.coffee cultivation at high altitude]    -0.5212      0.308     -1.692      0.091      -1.125       0.083
+C(topic)[T.container shipping]                     -0.4642      0.252     -1.844      0.065      -0.958       0.029
+C(topic)[T.coral reef ecosystems]                  -0.2530      0.275     -0.920      0.357      -0.792       0.286
+C(topic)[T.fermentation in food preservation]      -0.3239      0.246     -1.318      0.187      -0.806       0.158
+C(topic)[T.glacier retreat in the Alps]            -0.2802      0.287     -0.978      0.328      -0.842       0.281
+C(topic)[T.high-speed rail networks]               -1.0346      0.345     -3.002      0.003      -1.710      -0.359
+C(topic)[T.migratory bird navigation]              -0.0685      0.266     -0.257      0.797      -0.591       0.454
+C(topic)[T.modernizing electric grids]             -0.6902      0.273     -2.526      0.012      -1.226      -0.155
+C(topic)[T.offshore wind turbines]                 -0.1951      0.247     -0.789      0.430      -0.680       0.290
+C(topic)[T.olive oil production]                   -0.1731      0.253     -0.685      0.493      -0.668       0.322
+C(topic)[T.satellite navigation systems]           -0.5460      0.348     -1.567      0.117      -1.229       0.137
+C(topic)[T.seawater desalination]                  -0.3977      0.241     -1.648      0.099      -0.871       0.075
+C(topic)[T.sleep and memory consolidation]         -0.2235      0.272     -0.821      0.411      -0.757       0.310
+C(topic)[T.sourdough bread baking]                 -0.2042      0.282     -0.724      0.469      -0.757       0.348
+C(topic)[T.the James Webb Space Telescope]          0.1503      0.308      0.488      0.626      -0.454       0.754
+C(topic)[T.the Mediterranean diet]                 -0.4763      0.242     -1.969      0.049      -0.950      -0.002
+C(topic)[T.the craft of violin making]             -0.7974      0.277     -2.881      0.004      -1.340      -0.255
+C(topic)[T.the history of the bicycle]             -0.3318      0.312     -1.064      0.288      -0.943       0.280
+C(topic)[T.the invention of the printing press]    -0.3399      0.278     -1.221      0.222      -0.886       0.206
+C(topic)[T.the restoration of wetlands]            -0.3955      0.285     -1.389      0.165      -0.953       0.162
+C(topic)[T.the role of public libraries]           -0.6047      0.332     -1.820      0.069      -1.256       0.046
+C(topic)[T.tidal energy generation]                 0.2654      0.306      0.866      0.386      -0.335       0.866
+C(topic)[T.urban beekeeping]                       -0.5673      0.284     -1.996      0.046      -1.124      -0.010
+C(topic)[T.volcanic soils and agriculture]         -0.9084      0.288     -3.156      0.002      -1.473      -0.344
+z_len                                              -0.8953      0.050    -17.829      0.000      -0.994      -0.797
+===================================================================================================================
+== 5. H1 + H2 on the subsample ==
+subsample: 500 ids, 500 parsed records kept -> data/parsed_sub.jsonl
+{
+  "sentences": 500,
+  "sentences_reduced_to_1best_excluded": 6,
+  "pairs_by_kind_level": {
+    "genuine/DISTINCT": 8194,
+    "genuine/ILL_TYPED": 51,
+    "genuine/STRICT": 1036,
+    "genuine/UNPARSEABLE": 130,
+    "spurious/DISTINCT": 3965,
+    "spurious/ILL_TYPED": 2,
+    "spurious/STRICT": 2323,
+    "spurious/UNPARSEABLE": 181
+  },
+  "M_H1a_strict": 0.36943384223918574,
+  "M_H1a_welltyped_rewrite": 0.36943384223918574,
+  "M_H1_illtyped_rate": 0.0003090712409210323
+}
+{
+  "n_predications": 3033,
+  "M_H2b_mean_lead": 0.4673632582224934,
+  "M_H2b_frac_positive": 1.0
+}
+== 6. Route A prefix re-parsing (second long step) ==
+9779 prefixes to parse (0 already done)
+prefix batch 25/489; 3.2 min elapsed
+prefix batch 50/489; 5.9 min elapsed
+prefix batch 75/489; 8.8 min elapsed
+prefix batch 100/489; 11.2 min elapsed
+prefix batch 125/489; 13.9 min elapsed
+prefix batch 150/489; 16.8 min elapsed
+prefix batch 175/489; 19.5 min elapsed
+prefix batch 200/489; 22.9 min elapsed
+prefix batch 225/489; 25.5 min elapsed
+prefix batch 250/489; 28.2 min elapsed
+prefix batch 275/489; 31.1 min elapsed
+prefix batch 300/489; 34.1 min elapsed
+prefix batch 325/489; 37.1 min elapsed
+prefix batch 350/489; 39.9 min elapsed
+prefix batch 375/489; 42.5 min elapsed
+prefix batch 400/489; 45.0 min elapsed
+prefix batch 425/489; 47.7 min elapsed
+prefix batch 450/489; 50.6 min elapsed
+prefix batch 475/489; 53.6 min elapsed
+prefix batch 489/489; 55.2 min elapsed
+{
+  "n_prefixes": 9779,
+  "M_H2a_connectedness": 1.0,
+  "M_H2c_supertag_stability": 0.2032927702219041,
+  "note": "Route A: connectedness under a permissive root list; stability via supertag-prefix agreement with the final parse. Route B (incremental parser) refines both."
+}
+== 7. sensitivity: event templates on the subsample (amendment A1) ==
+cell 1/20  M1 x R1: 25 sentences
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   42.3s (4.23s/sent)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in    6.9s (3.47s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in    8.8s (8.79s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M1:R1:09:0 ok (timeout>45s at 25-best)
+                        ok    1 sentences in    8.5s (8.55s/sent)
+            ok    5 sentences in   19.4s (3.88s/sent)
+    ok    5 sentences in   20.0s (4.00s/sent)
+  cell done; 9.4 min elapsed
+cell 2/20  M1 x R2: 25 sentences
+    ok   20 sentences in   88.4s (4.42s/sent)
+    ok    5 sentences in   28.9s (5.77s/sent)
+  cell done; 11.4 min elapsed
+cell 3/20  M1 x R3: 25 sentences
+    ok   20 sentences in   89.2s (4.46s/sent)
+    ok    5 sentences in   26.5s (5.30s/sent)
+  cell done; 13.3 min elapsed
+cell 4/20  M1 x R4: 25 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   30.1s (15.07s/sent)
+                ok    3 sentences in   48.0s (16.00s/sent)
+            ok    5 sentences in   48.3s (9.65s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   41.3s (8.26s/sent)
+            ok    5 sentences in   60.2s (12.04s/sent)
+    ok    5 sentences in   56.7s (11.33s/sent)
+  cell done; 24.5 min elapsed
+cell 5/20  M1 x R5: 25 sentences
+    ok   20 sentences in   60.6s (3.03s/sent)
+    ok    5 sentences in   21.9s (4.39s/sent)
+  cell done; 25.9 min elapsed
+cell 6/20  M2 x R1: 25 sentences
+    ok   20 sentences in   89.3s (4.47s/sent)
+    ok    5 sentences in   21.1s (4.22s/sent)
+  cell done; 27.7 min elapsed
+cell 7/20  M2 x R2: 25 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   20.8s (10.38s/sent)
+                split 3 sentences (timeout>55s)
+                    1-best fallback M2:R2:07:9 ok (timeout>45s at 25-best)
+                    ok    2 sentences in    6.4s (3.20s/sent)
+            ok    5 sentences in   18.9s (3.79s/sent)
+        ok   10 sentences in   45.5s (4.55s/sent)
+    ok    5 sentences in   20.6s (4.12s/sent)
+  cell done; 36.3 min elapsed
+cell 8/20  M2 x R3: 25 sentences
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   44.7s (4.47s/sent)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   10.1s (5.07s/sent)
+                ok    3 sentences in   52.6s (17.53s/sent)
+            ok    5 sentences in   14.9s (2.98s/sent)
+    ok    5 sentences in   29.1s (5.82s/sent)
+  cell done; 43.8 min elapsed
+cell 9/20  M2 x R4: 25 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   32.9s (6.57s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    ok    1 sentences in   19.7s (19.70s/sent)
+                    1-best fallback M2:R4:08:1 ok (timeout>45s at 25-best)
+                ok    3 sentences in   19.9s (6.63s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   30.4s (6.08s/sent)
+            split 5 sentences (timeout>65s)
+                split 2 sentences (timeout>50s)
+                    ok    1 sentences in    8.6s (8.64s/sent)
+                    1-best fallback M2:R4:00:4 ok (timeout>45s at 25-best)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in   16.9s (16.86s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M2:R4:05:2 ok (timeout>45s at 25-best)
+                        ok    1 sentences in    9.2s (9.18s/sent)
+    ok    5 sentences in   48.5s (9.70s/sent)
+  cell done; 170.5 min elapsed
+cell 10/20  M2 x R5: 25 sentences
+    ok   20 sentences in   47.0s (2.35s/sent)
+    ok    5 sentences in   19.5s (3.89s/sent)
+  cell done; 171.6 min elapsed
+cell 11/20  M3 x R1: 25 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   16.5s (8.23s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in   18.4s (18.39s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M3:R1:09:9 ok (timeout>45s at 25-best)
+                        ok    1 sentences in   10.4s (10.42s/sent)
+            ok    5 sentences in   23.5s (4.69s/sent)
+        ok   10 sentences in   76.2s (7.62s/sent)
+    ok    5 sentences in   38.9s (7.79s/sent)
+  cell done; 182.3 min elapsed
+cell 12/20  M3 x R2: 25 sentences
+    ok   20 sentences in  102.2s (5.11s/sent)
+    ok    5 sentences in   29.1s (5.83s/sent)
+  cell done; 184.5 min elapsed
+cell 13/20  M3 x R3: 25 sentences
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   85.8s (8.58s/sent)
+        ok   10 sentences in   78.7s (7.87s/sent)
+    ok    5 sentences in   19.2s (3.84s/sent)
+  cell done; 250.0 min elapsed
+cell 14/20  M3 x R4: 25 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   47.7s (23.87s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in   19.7s (19.74s/sent)
+                    split 2 sentences (timeout>50s)
+                        ok    1 sentences in   18.4s (18.37s/sent)
+                        ok    1 sentences in   42.0s (41.96s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   11.0s (5.50s/sent)
+                split 3 sentences (timeout>55s)
+                    ok    1 sentences in   15.2s (15.23s/sent)
+                    split 2 sentences (timeout>50s)
+                        1-best fallback M3:R4:06:4 ok (timeout>45s at 25-best)
+                        ok    1 sentences in   17.6s (17.55s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   62.7s (12.54s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   26.6s (13.29s/sent)
+                ok    3 sentences in   54.2s (18.06s/sent)
+    split 5 sentences (timeout>65s)
+        ok    2 sentences in   19.4s (9.69s/sent)
+        split 3 sentences (timeout>55s)
+            ok    1 sentences in   11.5s (11.46s/sent)
+            split 2 sentences (timeout>50s)
+                ok    1 sentences in   16.0s (16.01s/sent)
+                ok    1 sentences in   44.7s (44.66s/sent)
+  cell done; 296.2 min elapsed
+cell 15/20  M3 x R5: 25 sentences
+    ok   20 sentences in   80.6s (4.03s/sent)
+    ok    5 sentences in   15.5s (3.09s/sent)
+  cell done; 297.8 min elapsed
+cell 16/20  M4 x R1: 25 sentences
+    ok   20 sentences in  123.0s (6.15s/sent)
+    ok    5 sentences in   31.1s (6.22s/sent)
+  cell done; 300.4 min elapsed
+cell 17/20  M4 x R2: 25 sentences
+    split 20 sentences (timeout>140s)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   51.2s (10.23s/sent)
+            ok    5 sentences in   58.7s (11.75s/sent)
+        ok   10 sentences in   56.1s (5.61s/sent)
+    ok    5 sentences in   29.2s (5.84s/sent)
+  cell done; 307.5 min elapsed
+cell 18/20  M4 x R3: 25 sentences
+    ok   20 sentences in  106.8s (5.34s/sent)
+    ok    5 sentences in   43.3s (8.67s/sent)
+  cell done; 310.0 min elapsed
+cell 19/20  M4 x R4: 25 sentences
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   64.2s (6.42s/sent)
+        split 10 sentences (timeout>90s)
+            ok    5 sentences in   58.4s (11.68s/sent)
+            split 5 sentences (timeout>65s)
+                ok    2 sentences in   46.2s (23.11s/sent)
+                ok    3 sentences in   31.9s (10.63s/sent)
+    ok    5 sentences in   34.7s (6.95s/sent)
+  cell done; 318.8 min elapsed
+cell 20/20  M4 x R5: 25 sentences
+    split 20 sentences (timeout>140s)
+        ok   10 sentences in   65.6s (6.56s/sent)
+        ok   10 sentences in   84.7s (8.47s/sent)
+    ok    5 sentences in   35.2s (7.05s/sent)
+  cell done; 324.3 min elapsed
+PARSE DONE: 500 parsed (493 at 25-best, 7 reduced to 1-best), 0 lift failures -> data/parsed_sub_event_failures.jsonl; 324.3 min total
+{
+  "sentences": 500,
+  "sentences_reduced_to_1best_excluded": 7,
+  "pairs_by_kind_level": {
+    "genuine/DISTINCT": 56198,
+    "genuine/ILL_TYPED": 2160,
+    "genuine/REWRITE": 295,
+    "genuine/STRICT": 3961,
+    "genuine/UNPARSEABLE": 599,
+    "spurious/DISTINCT": 65814,
+    "spurious/ILL_TYPED": 1934,
+    "spurious/REWRITE": 72,
+    "spurious/STRICT": 11742,
+    "spurious/UNPARSEABLE": 678
+  },
+  "M_H1a_strict": 0.15125985469160613,
+  "M_H1a_welltyped_rewrite": 0.1521873550780646,
+  "M_H1_illtyped_rate": 0.02410269192422732
+}
+{
+  "n_predications": 8304,
+  "M_H2b_mean_lead": 0.5146803644067809,
+  "M_H2b_frac_positive": 0.9998795761078998
+}
+===== ALL DONE Mon Nov 23 17:21:52 CET 2026 =====
+Send back the folder data/results (zip it).

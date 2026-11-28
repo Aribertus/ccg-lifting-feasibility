@@ -1,0 +1,11 @@
+{
+  "kept": 2922,
+  "rejected": 152,
+  "reasons": {
+    "NONDECL": 48,
+    "LEN": 82,
+    "INTERROG": 18,
+    "CODEURL": 2,
+    "DUP": 2
+  }
+}

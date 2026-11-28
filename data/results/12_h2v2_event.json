@@ -1,0 +1,53 @@
+{
+  "arity_1_properties": {
+    "n": 6480,
+    "top1_mean_lead": 0.417,
+    "top1_frac_positive": 0.818,
+    "best_eq_mean_lead": 0.42,
+    "best_eq_frac_positive": 0.824
+  },
+  "arity_2plus_relations": {
+    "n": 611,
+    "top1_mean_lead": 0.214,
+    "top1_frac_positive": 0.463,
+    "best_eq_mean_lead": 0.216,
+    "best_eq_frac_positive": 0.468
+  },
+  "relations_by_register": {
+    "R1": {
+      "n": 127,
+      "top1_mean_lead": 0.182,
+      "top1_frac_positive": 0.386,
+      "best_eq_mean_lead": 0.187,
+      "best_eq_frac_positive": 0.402
+    },
+    "R2": {
+      "n": 116,
+      "top1_mean_lead": 0.168,
+      "top1_frac_positive": 0.371,
+      "best_eq_mean_lead": 0.168,
+      "best_eq_frac_positive": 0.371
+    },
+    "R3": {
+      "n": 113,
+      "top1_mean_lead": 0.246,
+      "top1_frac_positive": 0.496,
+      "best_eq_mean_lead": 0.247,
+      "best_eq_frac_positive": 0.496
+    },
+    "R4": {
+      "n": 153,
+      "top1_mean_lead": 0.228,
+      "top1_frac_positive": 0.51,
+      "best_eq_mean_lead": 0.228,
+      "best_eq_frac_positive": 0.51
+    },
+    "R5": {
+      "n": 102,
+      "top1_mean_lead": 0.248,
+      "top1_frac_positive": 0.559,
+      "best_eq_mean_lead": 0.252,
+      "best_eq_frac_positive": 0.569
+    }
+  }
+}

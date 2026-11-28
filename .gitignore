@@ -1,0 +1,43 @@
+# --- large intermediates (released as a zip on the GitHub release, not in git)
+data/parses/
+data/parses_event/
+data/parses_sub*/
+data/prefix*/
+data/parsed.jsonl
+data/parsed_sub*.jsonl
+data/parsed_resem*.jsonl
+data/parsed_event*.jsonl
+data/rot*/
+*.fail
+
+# keep the 1-best trees: they reproduce H1 and the rotated H2
+!data/onebest/
+
+# --- secrets: keys live only in ~/.bashrc in WSL
+.env
+*.env
+*.key
+secrets*
+smoke_output*.txt
+
+# --- archives and leftovers
+*.zip
+*.tar
+*.tar.gz
+*.bak
+*~
+*.swp
+
+# --- Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
