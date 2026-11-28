@@ -1,0 +1,385 @@
+{
+ "overall": {
+  "sentences": 2922,
+  "rotated_sentences": 2880,
+  "rotations": 29049,
+  "type_raisings": 3390,
+  "category_errors": 0,
+  "lift_normal_form": 0.977,
+  "lift_rotated": 0.978,
+  "H1_rotated_and_lifted": 2814,
+  "H1_levels": {
+   "STRICT": 2790,
+   "UNPARSEABLE": 3,
+   "ILL_TYPED": 21
+  },
+  "H1_invariance": 0.9915,
+  "connectedness_normal_form": 0.152,
+  "connectedness_rotated": 0.235,
+  "relations_n": 9280,
+  "relations_frac_before_end_nf": 0.549,
+  "relations_frac_before_end_rot": 0.669,
+  "relations_mean_lead_nf": 0.287,
+  "relations_mean_lead_rot": 0.364,
+  "properties_n": 37893,
+  "properties_frac_before_end_nf": 0.808,
+  "properties_frac_before_end_rot": 0.834,
+  "relations_earlier_with_rotation": 0.243,
+  "relations_later_with_rotation": 0.0
+ },
+ "by_register": {
+  "R1": {
+   "sentences": 622,
+   "rotated_sentences": 612,
+   "rotations": 6257,
+   "type_raisings": 704,
+   "category_errors": 0,
+   "lift_normal_form": 0.986,
+   "lift_rotated": 0.986,
+   "H1_rotated_and_lifted": 603,
+   "H1_levels": {
+    "STRICT": 597,
+    "ILL_TYPED": 6
+   },
+   "H1_invariance": 0.99,
+   "connectedness_normal_form": 0.16,
+   "connectedness_rotated": 0.25,
+   "relations_n": 2060,
+   "relations_frac_before_end_nf": 0.535,
+   "relations_frac_before_end_rot": 0.662,
+   "relations_mean_lead_nf": 0.274,
+   "relations_mean_lead_rot": 0.356,
+   "properties_n": 8335,
+   "properties_frac_before_end_nf": 0.825,
+   "properties_frac_before_end_rot": 0.847,
+   "relations_earlier_with_rotation": 0.25,
+   "relations_later_with_rotation": 0.0
+  },
+  "R2": {
+   "sentences": 662,
+   "rotated_sentences": 647,
+   "rotations": 5353,
+   "type_raisings": 659,
+   "category_errors": 0,
+   "lift_normal_form": 0.977,
+   "lift_rotated": 0.977,
+   "H1_rotated_and_lifted": 632,
+   "H1_levels": {
+    "STRICT": 623,
+    "UNPARSEABLE": 1,
+    "ILL_TYPED": 8
+   },
+   "H1_invariance": 0.9858,
+   "connectedness_normal_form": 0.161,
+   "connectedness_rotated": 0.23,
+   "relations_n": 2117,
+   "relations_frac_before_end_nf": 0.515,
+   "relations_frac_before_end_rot": 0.639,
+   "relations_mean_lead_nf": 0.275,
+   "relations_mean_lead_rot": 0.341,
+   "properties_n": 8079,
+   "properties_frac_before_end_nf": 0.821,
+   "properties_frac_before_end_rot": 0.845,
+   "relations_earlier_with_rotation": 0.24,
+   "relations_later_with_rotation": 0.0
+  },
+  "R3": {
+   "sentences": 620,
+   "rotated_sentences": 608,
+   "rotations": 5220,
+   "type_raisings": 706,
+   "category_errors": 0,
+   "lift_normal_form": 0.974,
+   "lift_rotated": 0.976,
+   "H1_rotated_and_lifted": 592,
+   "H1_levels": {
+    "STRICT": 589,
+    "ILL_TYPED": 3
+   },
+   "H1_invariance": 0.9949,
+   "connectedness_normal_form": 0.158,
+   "connectedness_rotated": 0.237,
+   "relations_n": 1867,
+   "relations_frac_before_end_nf": 0.559,
+   "relations_frac_before_end_rot": 0.659,
+   "relations_mean_lead_nf": 0.313,
+   "relations_mean_lead_rot": 0.379,
+   "properties_n": 8178,
+   "properties_frac_before_end_nf": 0.802,
+   "properties_frac_before_end_rot": 0.828,
+   "relations_earlier_with_rotation": 0.205,
+   "relations_later_with_rotation": 0.0
+  },
+  "R4": {
+   "sentences": 427,
+   "rotated_sentences": 424,
+   "rotations": 3788,
+   "type_raisings": 406,
+   "category_errors": 0,
+   "lift_normal_form": 0.946,
+   "lift_rotated": 0.946,
+   "H1_rotated_and_lifted": 401,
+   "H1_levels": {
+    "STRICT": 397,
+    "UNPARSEABLE": 1,
+    "ILL_TYPED": 3
+   },
+   "H1_invariance": 0.99,
+   "connectedness_normal_form": 0.114,
+   "connectedness_rotated": 0.165,
+   "relations_n": 1437,
+   "relations_frac_before_end_nf": 0.567,
+   "relations_frac_before_end_rot": 0.643,
+   "relations_mean_lead_nf": 0.294,
+   "relations_mean_lead_rot": 0.35,
+   "properties_n": 7216,
+   "properties_frac_before_end_nf": 0.805,
+   "properties_frac_before_end_rot": 0.821,
+   "relations_earlier_with_rotation": 0.169,
+   "relations_later_with_rotation": 0.0
+  },
+  "R5": {
+   "sentences": 591,
+   "rotated_sentences": 589,
+   "rotations": 8431,
+   "type_raisings": 915,
+   "category_errors": 0,
+   "lift_normal_form": 0.995,
+   "lift_rotated": 0.995,
+   "H1_rotated_and_lifted": 586,
+   "H1_levels": {
+    "STRICT": 584,
+    "ILL_TYPED": 1,
+    "UNPARSEABLE": 1
+   },
+   "H1_invariance": 0.9966,
+   "connectedness_normal_form": 0.152,
+   "connectedness_rotated": 0.274,
+   "relations_n": 1799,
+   "relations_frac_before_end_nf": 0.578,
+   "relations_frac_before_end_rot": 0.743,
+   "relations_mean_lead_nf": 0.285,
+   "relations_mean_lead_rot": 0.397,
+   "properties_n": 6085,
+   "properties_frac_before_end_nf": 0.777,
+   "properties_frac_before_end_rot": 0.827,
+   "relations_earlier_with_rotation": 0.334,
+   "relations_later_with_rotation": 0.0
+  }
+ },
+ "by_model": {
+  "M1": {
+   "sentences": 915,
+   "rotated_sentences": 902,
+   "rotations": 7172,
+   "type_raisings": 1065,
+   "category_errors": 0,
+   "lift_normal_form": 0.981,
+   "lift_rotated": 0.983,
+   "H1_rotated_and_lifted": 885,
+   "H1_levels": {
+    "STRICT": 882,
+    "UNPARSEABLE": 1,
+    "ILL_TYPED": 2
+   },
+   "H1_invariance": 0.9966,
+   "connectedness_normal_form": 0.17,
+   "connectedness_rotated": 0.265,
+   "relations_n": 2708,
+   "relations_frac_before_end_nf": 0.511,
+   "relations_frac_before_end_rot": 0.653,
+   "relations_mean_lead_nf": 0.274,
+   "relations_mean_lead_rot": 0.361,
+   "properties_n": 10885,
+   "properties_frac_before_end_nf": 0.798,
+   "properties_frac_before_end_rot": 0.821,
+   "relations_earlier_with_rotation": 0.244,
+   "relations_later_with_rotation": 0.0
+  },
+  "M2": {
+   "sentences": 659,
+   "rotated_sentences": 637,
+   "rotations": 6043,
+   "type_raisings": 810,
+   "category_errors": 0,
+   "lift_normal_form": 0.979,
+   "lift_rotated": 0.979,
+   "H1_rotated_and_lifted": 623,
+   "H1_levels": {
+    "STRICT": 614,
+    "ILL_TYPED": 8,
+    "UNPARSEABLE": 1
+   },
+   "H1_invariance": 0.9856,
+   "connectedness_normal_form": 0.175,
+   "connectedness_rotated": 0.273,
+   "relations_n": 2057,
+   "relations_frac_before_end_nf": 0.571,
+   "relations_frac_before_end_rot": 0.69,
+   "relations_mean_lead_nf": 0.299,
+   "relations_mean_lead_rot": 0.368,
+   "properties_n": 7644,
+   "properties_frac_before_end_nf": 0.819,
+   "properties_frac_before_end_rot": 0.845,
+   "relations_earlier_with_rotation": 0.249,
+   "relations_later_with_rotation": 0.0
+  },
+  "M3": {
+   "sentences": 699,
+   "rotated_sentences": 696,
+   "rotations": 7607,
+   "type_raisings": 742,
+   "category_errors": 0,
+   "lift_normal_form": 0.971,
+   "lift_rotated": 0.971,
+   "H1_rotated_and_lifted": 676,
+   "H1_levels": {
+    "STRICT": 670,
+    "ILL_TYPED": 6
+   },
+   "H1_invariance": 0.9911,
+   "connectedness_normal_form": 0.129,
+   "connectedness_rotated": 0.194,
+   "relations_n": 2363,
+   "relations_frac_before_end_nf": 0.582,
+   "relations_frac_before_end_rot": 0.682,
+   "relations_mean_lead_nf": 0.303,
+   "relations_mean_lead_rot": 0.374,
+   "properties_n": 10835,
+   "properties_frac_before_end_nf": 0.803,
+   "properties_frac_before_end_rot": 0.832,
+   "relations_earlier_with_rotation": 0.221,
+   "relations_later_with_rotation": 0.0
+  },
+  "M4": {
+   "sentences": 649,
+   "rotated_sentences": 645,
+   "rotations": 8227,
+   "type_raisings": 773,
+   "category_errors": 0,
+   "lift_normal_form": 0.977,
+   "lift_rotated": 0.977,
+   "H1_rotated_and_lifted": 630,
+   "H1_levels": {
+    "STRICT": 624,
+    "ILL_TYPED": 5,
+    "UNPARSEABLE": 1
+   },
+   "H1_invariance": 0.9905,
+   "connectedness_normal_form": 0.126,
+   "connectedness_rotated": 0.2,
+   "relations_n": 2152,
+   "relations_frac_before_end_nf": 0.538,
+   "relations_frac_before_end_rot": 0.654,
+   "relations_mean_lead_nf": 0.276,
+   "relations_mean_lead_rot": 0.355,
+   "properties_n": 8529,
+   "properties_frac_before_end_nf": 0.817,
+   "properties_frac_before_end_rot": 0.844,
+   "relations_earlier_with_rotation": 0.258,
+   "relations_later_with_rotation": 0.0
+  }
+ },
+ "non_strict_examples": [
+  {
+   "sent_id": "M1:R2:03:1",
+   "h1": "UNPARSEABLE",
+   "sentence": "They manage this not with a single built - in compass , but by combining several kinds of information ."
+  },
+  {
+   "sent_id": "M1:R2:03:8",
+   "h1": "ILL_TYPED",
+   "sentence": "Young birds often inherit a rough direction and travel schedule , while experience and , in some species , guidance from older birds improve their routes ."
+  },
+  {
+   "sent_id": "M1:R2:04:2",
+   "h1": "ILL_TYPED",
+   "sentence": "Using knives , gouges , and small planes , the maker carves the front and back into shallow arches , carefully adjusting their thickness ."
+  },
+  {
+   "sent_id": "M2:R1:03:9",
+   "h1": "ILL_TYPED",
+   "sentence": "The carved f - holes , the delicate bass bar glued inside the top , and the slender sound post wedged between plate and back all shape the tone ."
+  },
+  {
+   "sent_id": "M2:R1:10:6",
+   "h1": "ILL_TYPED",
+   "sentence": "Coffee in Guatemala , tea in Kenya , grapes on Mount Etna and rice terraces in Bali all benefit from such conditions ."
+  },
+  {
+   "sent_id": "M2:R1:12:7",
+   "h1": "ILL_TYPED",
+   "sentence": "It also offers a way to reduce food waste , since surplus vegetables , grains , and dairy can be transformed into stable products rather than discarded ."
+  },
+  {
+   "sent_id": "M2:R2:00:6",
+   "h1": "ILL_TYPED",
+   "sentence": "Inside , a slim bar of spruce runs beneath the lower strings , and a small dowel called the sound post stands between top and back ."
+  },
+  {
+   "sent_id": "M2:R2:01:3",
+   "h1": "ILL_TYPED",
+   "sentence": "At the mill , the olives are washed and crushed , traditionally between stone wheels and now usually with steel hammers , producing a thick paste of flesh , ski"
+  },
+  {
+   "sent_id": "M2:R2:04:4",
+   "h1": "ILL_TYPED",
+   "sentence": "Many spread their motors along the train rather than relying on a single locomotive , which improves acceleration and braking ."
+  },
+  {
+   "sent_id": "M2:R3:11:6",
+   "h1": "ILL_TYPED",
+   "sentence": "Webb 's development was famously over budget and delayed , but those costs are sunk , and the observatory now operates with remarkable efficiency ."
+  },
+  {
+   "sent_id": "M2:R4:02:3",
+   "h1": "UNPARSEABLE",
+   "sentence": "This empirical approach has persisted alongside , and often in tension with , scientific attempts to explain how such instruments radiate sound ."
+  },
+  {
+   "sent_id": "M2:R4:07:0",
+   "h1": "ILL_TYPED",
+   "sentence": "High - speed rail ( HSR ) has become one of the most significant transport investments of the past six decades , reshaping intercity travel across East Asia , E"
+  },
+  {
+   "sent_id": "M3:R1:01:8",
+   "h1": "ILL_TYPED",
+   "sentence": "With antique Italian violins fetching millions at auction and largely priced out of reach for working players , conservatory students , orchestra professionals "
+  },
+  {
+   "sent_id": "M3:R1:07:4",
+   "h1": "ILL_TYPED",
+   "sentence": "Consequently , wholesale prices surged , forcing food manufacturers to reformulate products and prompting price - sensitive consumers to switch to cheaper alter"
+  },
+  {
+   "sent_id": "M3:R2:03:11",
+   "h1": "ILL_TYPED",
+   "sentence": "Healthy reefs are therefore irreplaceable engines of life that sustain both marine biodiversity and human well - being worldwide ."
+  },
+  {
+   "sent_id": "M3:R2:05:1",
+   "h1": "ILL_TYPED",
+   "sentence": "Keepers set up wooden hives on flat rooftops , sunny balconies , backyards , and in community gardens ."
+  },
+  {
+   "sent_id": "M3:R4:06:4",
+   "h1": "ILL_TYPED",
+   "sentence": "Its integrated payload of four scientific instruments provides wide - field imaging , high - contrast coronagraphy , and multi - object as well as integral - fi"
+  },
+  {
+   "sent_id": "M3:R4:08:5",
+   "h1": "ILL_TYPED",
+   "sentence": "Despite robust consensus regarding its cardiometabolic and neuroprotective efficacy , substantial interindividual heterogeneity persists in physiological respon"
+  },
+  {
+   "sent_id": "M4:R1:07:1",
+   "h1": "ILL_TYPED",
+   "sentence": "The process involves removing salt and other minerals from seawater to produce drinking water , and is often used in areas with limited rainfall or where ground"
+  },
+  {
+   "sent_id": "M4:R2:07:7",
+   "h1": "ILL_TYPED",
+   "sentence": "By understanding how to create more durable and self - healing materials , scientists and engineers can develop new technologies that reduce the need for freque"
+  }
+ ]
+}

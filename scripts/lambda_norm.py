@@ -309,10 +309,25 @@ def compare(fa: str, fb: str) -> Comparison:
     return Comparison("DISTINCT", na, nb)
 
 
+def _canon(e: Expression) -> str:
+    """Order-insensitive canonical form: alpha-rename, sort conjuncts, and
+    repeat to a fixed point (sorting must not depend on the arbitrary
+    names of bound variables, so renaming comes first)."""
+    cur = alpha_canonical(e)
+    for _ in range(6):
+        nxt = alpha_canonical(_sort_conjuncts(cur))
+        if str(nxt) == str(cur):
+            break
+        cur = nxt
+    return str(cur)
+
+
 def compare_pair(fa: str, fb: str) -> str:
     """Four-level H1 comparison: ILL_TYPED | STRICT | REWRITE | DISTINCT
     (or UNPARSEABLE). The rewrite system R is applied to a fixed point,
     with entity evidence pooled from both terms (R3)."""
+    if fa == fb:
+        return "STRICT"          # identical output (even if unreadable)
     try:
         ea, eb = parse(fa).simplify(), parse(fb).simplify()
     except Exception:
@@ -320,9 +335,7 @@ def compare_pair(fa: str, fb: str) -> str:
     if ill_typed(ea) or ill_typed(eb):
         return "ILL_TYPED"
     ea, eb = eta_reduce(ea), eta_reduce(eb)
-    sa = str(alpha_canonical(_sort_conjuncts(ea)))
-    sb = str(alpha_canonical(_sort_conjuncts(eb)))
-    if sa == sb:
+    if _canon(ea) == _canon(eb):
         return "STRICT"
     try:
         ea, eb = drop_truep(ea), drop_truep(eb)
@@ -333,8 +346,7 @@ def compare_pair(fa: str, fb: str) -> str:
             ents = constants_of(ea) | constants_of(eb)
             ea, eb = collapse_entities(ea, ents), collapse_entities(eb, ents)
             ea, eb = drop_truep(ea), drop_truep(eb)
-        ra = str(alpha_canonical(_sort_conjuncts(ea)))
-        rb = str(alpha_canonical(_sort_conjuncts(eb)))
+        ra, rb = _canon(ea), _canon(eb)
     except Exception:
         return "UNPARSEABLE"
     return "REWRITE" if ra == rb else "DISTINCT"
