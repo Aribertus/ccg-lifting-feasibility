@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "CCG lifting feasibility study: code, data and results"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/Aribertus/ccg-lifting-feasibility"
+authors:
+  - family-names: Pareschi
+    given-names: Remo
+    affiliation: "Stake Lab, University of Molise"
+preferred-citation:
+  type: article
+  title: "From Dependency to Compositionality: A Neurosymbolic Lifting of LLM Outputs via Combinatory Categorial Grammar"
+  authors:
+    - family-names: Pareschi
+      given-names: Remo
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2607.18961"
+  url: "https://arxiv.org/abs/2607.18961"
